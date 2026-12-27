@@ -1,0 +1,1189 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" x-tvg-url="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml"
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="Dazn la liga FHD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Dazn la liga FHD
+https://sxcce.dpdns.org/live/224832.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="Dazn la liga HD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Dazn la liga HD
+https://sxcce.dpdns.org/live/224834.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-name="Dazn la líga 2 FHD" tvg-logo="https://i.imgur.com/mfZExZx.png" group-title="CANALES PREMIUM",Dazn la líga 2 FHD
+https://sxcce.dpdns.org/live/224831.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-name="Dazn la liga 2 HD" tvg-logo="https://i.imgur.com/mfZExZx.png" group-title="CANALES PREMIUM",Dazn la liga 2 HD
+https://sxcce.dpdns.org/live/224833.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="Movistar la liga FHD" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="CANALES PREMIUM",Movistar la liga FHD
+https://sxcce.dpdns.org/live/30905.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="Movistar la liga HD" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="CANALES PREMIUM",Movistar la liga HD
+https://sxcce.dpdns.org/live/30974.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga HDR" tvg-name="Movistar la liga HDR" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="CANALES PREMIUM",Movistar la liga HDR
+https://sxcce.dpdns.org/live/1398661.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-name="Movistar la liga 2 FHD" tvg-logo="https://lo1.in/sp/mvstlg2.png" group-title="CANALES PREMIUM",Movistar la liga 2 FHD
+https://sxcce.dpdns.org/live/33672.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-name="Movistar la liga 2 HD" tvg-logo="https://lo1.in/sp/mvstlg2.png" group-title="CANALES PREMIUM",Movistar la liga 2 HD
+https://sxcce.dpdns.org/live/1088.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 2 HDR" tvg-name="Movistar la liga 2 HDR" tvg-logo="https://lo1.in/sp/mvstlg2.png" group-title="CANALES PREMIUM",Movistar la liga 2 HDR
+https://sxcce.dpdns.org/live/1398662.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-name="Movistar la liga 3 FHD" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="CANALES PREMIUM",Movistar la liga 3 FHD
+https://sxcce.dpdns.org/live/33673.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-name="Movistar la liga 3 HD" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="CANALES PREMIUM",Movistar la liga 3 HD
+https://sxcce.dpdns.org/live/1089.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-name="Movistar la liga 4 FHD" tvg-logo="https://lo1.in/sp/mvstlg4.png" group-title="CANALES PREMIUM",Movistar la liga 4 FHD
+https://sxcce.dpdns.org/live/33674.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-name="Movistar la liga 4 HD" tvg-logo="https://lo1.in/sp/mvstlg4.png" group-title="CANALES PREMIUM",Movistar la liga 4 HD
+https://sxcce.dpdns.org/live/156412.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="Liga de campeones 1 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 1 FHD
+https://sxcce.dpdns.org/live/33682.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="Liga de campeones 1 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 1 HD
+https://sxcce.dpdns.org/live/30973.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-name="Liga de campeones 2 FHD" tvg-logo="https://lo1.in/sp/M+ LIGA DE CAMPEONES 4.png" group-title="CANALES PREMIUM",Liga de campeones 2 FHD
+https://sxcce.dpdns.org/live/33683.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-name="Liga de campeones 2 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 2 HD
+https://sxcce.dpdns.org/live/96466.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-name="Liga de campeones 3 FHD" tvg-logo="https://lo1.in/sp/mvstlg10.png" group-title="CANALES PREMIUM",Liga de campeones 3 FHD
+https://sxcce.dpdns.org/live/33678.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-name="Liga de campeones 3 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 3 HD
+https://sxcce.dpdns.org/live/140621.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-name="Liga de campeones 4 FHD" tvg-logo="https://lo1.in/sp/mvstlg9.png" group-title="CANALES PREMIUM",Liga de campeones 4 FHD
+https://sxcce.dpdns.org/live/33677.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-name="Liga de campeones 4 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 4 HD
+https://sxcce.dpdns.org/live/140622.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-name="Liga de campeones 5 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 5 FHD
+https://sxcce.dpdns.org/live/210788.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-name="Liga de campeones 5 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 5 HD
+https://sxcce.dpdns.org/live/140623.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 6" tvg-name="Liga de campeones 6 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 6 FHD
+https://sxcce.dpdns.org/live/140624.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 6" tvg-name="Liga de campeones 6 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="CANALES PREMIUM",Liga de campeones 6 HD
+https://sxcce.dpdns.org/live/140624.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-name="Movistar deportes 1 FHD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 1 FHD
+https://sxcce.dpdns.org/live/30908.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-name="Movistar deportes 1 HD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 1 HD
+https://sxcce.dpdns.org/live/156416.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-name="Movistar deportes 2 FHD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 2 FHD
+https://sxcce.dpdns.org/live/33681.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-name="Movistar deportes 2 HD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 2 HD
+https://sxcce.dpdns.org/live/29158.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-name="Movistar deportes 3 FHD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 3 FHD
+https://sxcce.dpdns.org/live/33680.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-name="Movistar deportes 3 HD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 3 HD
+https://sxcce.dpdns.org/live/29159.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-name="Movistar deportes 4 FHD" tvg-logo="https://lo1.in/sp/teledepo.png" group-title="CANALES PREMIUM",Movistar deportes 4 FHD
+https://sxcce.dpdns.org/live/1093.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-name="Movistar deportes 4 HD" tvg-logo="https://lo1.in/sp/teledepo.png" group-title="CANALES PREMIUM",Movistar deportes 4 HD
+https://sxcce.dpdns.org/live/187350.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-name="Movistar deportes 5 FHD" tvg-logo="https://lo1.in/sp/mvstlg8.png" group-title="CANALES PREMIUM",Movistar deportes 5 FHD
+https://sxcce.dpdns.org/live/33676.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-name="Movistar deportes 5 HD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 5 HD
+https://sxcce.dpdns.org/live/156415.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 6" tvg-name="Movistar deportes 6 FHD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 6 FHD
+https://sxcce.dpdns.org/live/210787.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 6" tvg-name="Movistar deportes 6 HD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="CANALES PREMIUM",Movistar deportes 6 HD
+https://sxcce.dpdns.org/live/156414.m3u8
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="Dazn 1 FHD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Dazn 1 FHD
+https://sxcce.dpdns.org/live/91781.m3u8
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="Dazn 1 HD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Dazn 1 HD
+https://sxcce.dpdns.org/live/30642.m3u8
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-name="Dazn 2 FHD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Dazn 2 FHD
+https://sxcce.dpdns.org/live/91782.m3u8
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-name="Dazn 2 HD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Dazn 2 HD
+https://sxcce.dpdns.org/live/30643.m3u8
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-name="Dazn 3 FHD" tvg-logo="https://lo1.in/sp/DAZN 3 ESPAÑA.png" group-title="CANALES PREMIUM",Dazn 3 FHD
+https://sxcce.dpdns.org/live/97617.m3u8
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-name="Dazn 3 HD" tvg-logo="https://lo1.in/sp/DAZN 3 ESPAÑA.png" group-title="CANALES PREMIUM",Dazn 3 HD
+https://sxcce.dpdns.org/live/97621.m3u8
+#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-name="Dazn 4 FHD" tvg-logo="https://lo1.in/sp/DAZN 4 ESPAÑA.png" group-title="CANALES PREMIUM",Dazn 4 FHD
+https://sxcce.dpdns.org/live/97618.m3u8
+#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-name="Dazn 4 HD" tvg-logo="https://lo1.in/sp/DAZN 4 ESPAÑA.png" group-title="CANALES PREMIUM",Dazn 4 HD
+https://sxcce.dpdns.org/live/97622.m3u8
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-name="Formula 1 HEVC" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Formula 1 HEVC
+https://sxcce.dpdns.org/live/33738.m3u8
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-name="Formula 1 HD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="CANALES PREMIUM",Formula 1 HD
+https://sxcce.dpdns.org/live/30976.m3u8
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-name="Moto Gp FHD" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="CANALES PREMIUM",Moto Gp FHD
+https://sxcce.dpdns.org/live/1349240.m3u8
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-name="Moto Gp HD" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="CANALES PREMIUM",Moto Gp HD
+https://sxcce.dpdns.org/live/1349239.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus HD" tvg-name="Movistar Plus FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="CANALES PREMIUM",Movistar Plus FHD
+https://sxcce.dpdns.org/live/2429.m3u8
+#EXTINF:-1 tvg-id="M+ Acción HD" tvg-name="Movistar Acción HEVC" tvg-logo="https://lo1.in/sp/M+ ACCION.png" group-title="CANALES PREMIUM",Movistar Acción HEVC
+https://sxcce.dpdns.org/live/33720.m3u8
+#EXTINF:-1 tvg-id="M+ Drama HD" tvg-name="Movistar drama FHD" tvg-logo="https://lo1.in/sp/M+ DRAMA.png" group-title="CANALES PREMIUM",Movistar drama FHD
+https://sxcce.dpdns.org/live/30881.m3u8
+#EXTINF:-1 tvg-id="M+ Estrenos HD" tvg-name="Movistar estrenos EVC" tvg-logo="https://lo1.in/sp/mestr.png" group-title="CANALES PREMIUM",Movistar estrenos EVC
+https://sxcce.dpdns.org/live/1290041.m3u8
+#EXTINF:-1 tvg-id="M+ Comedia HD" tvg-name="Movistar comedia FHD" tvg-logo="https://lo1.in/sp/mvistcom.png" group-title="CANALES PREMIUM",Movistar comedia FHD
+https://sxcce.dpdns.org/live/30880.m3u8
+#EXTINF:-1 tvg-id="M+ Indie HD" tvg-name="Movistar indie HD" tvg-logo="https://lo1.in/sp/sp.png" group-title="CANALES PREMIUM",Movistar indie HD
+https://sxcce.dpdns.org/live/1226163.m3u8
+#EXTINF:-1 tvg-id="M+ Cine Español" tvg-name="Movistar cine español FHD" tvg-logo="https://lo1.in/sp/mcinesp.png" group-title="CANALES PREMIUM",Movistar cine español FHD
+https://sxcce.dpdns.org/live/30883.m3u8
+#EXTINF:-1 tvg-id="M+ Originales HD" tvg-name="Movistar originales FHD" tvg-logo="https://lo1.in/sp/M.png" group-title="CANALES PREMIUM",Movistar originales FHD
+https://sxcce.dpdns.org/live/30889.m3u8
+#EXTINF:-1 tvg-id="AMC Crime" tvg-name="Amc Crime HD" tvg-logo="https://i.imgur.com/g8zMKwk.png" group-title="CANALES PREMIUM",Amc Crime HD
+https://sxcce.dpdns.org/live/5179.m3u8
+#EXTINF:-1 tvg-id="AXN Movies HD" tvg-name="Axn Movies FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/AXN_Movies_logo.svg/revision/latest/scale-to-width-down/512" group-title="CANALES PREMIUM",Axn Movies FHD
+https://sxcce.dpdns.org/live/30893.m3u8
+#EXTINF:-1 tvg-id="DMAX" tvg-name="Dmax HEVC" tvg-logo="https://i.imgur.com/En2sLlW.png" group-title="CANALES PREMIUM",Dmax HEVC
+https://sxcce.dpdns.org/live/1073.m3u8
+#EXTINF:-1 tvg-id="AMC Break" tvg-name="Amc Break FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="CANALES PREMIUM",Amc Break FHD
+https://sxcce.dpdns.org/live/210784.m3u8
+#EXTINF:-1 tvg-id="Calle 13 HD" tvg-name="Calle 13 HEVC" tvg-logo="https://lo1.in/sp/CALLE 13.png" group-title="CANALES PREMIUM",Calle 13 HEVC
+https://sxcce.dpdns.org/live/33732.m3u8
+#EXTINF:-1 tvg-id="AXN HD" tvg-name="AXN FHD" tvg-logo="https://lo1.in/sp/AXN VOS.png" group-title="CANALES PREMIUM",AXN FHD
+https://sxcce.dpdns.org/live/30892.m3u8
+#EXTINF:-1 tvg-id="M+ Documentales HD" tvg-name="Movistar documentales FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="CANALES PREMIUM",Movistar documentales FHD
+https://sxcce.dpdns.org/live/1290031.m3u8
+#EXTINF:-1 tvg-id="National Geographic HD" tvg-name="Nat geographic HEVC" tvg-logo="https://lo1.in/fr/Nat geo HD.png" group-title="CANALES PREMIUM",Nat geographic HEVC
+https://sxcce.dpdns.org/live/33742.m3u8
+#EXTINF:-1 tvg-id="Nat Geo Wild HD" tvg-name="Nat geo wild FHD" tvg-logo="https://lo1.in/fr/Nat geo wild HD.png" group-title="CANALES PREMIUM",Nat geo wild FHD
+https://sxcce.dpdns.org/live/30915.m3u8
+#EXTINF:-1 tvg-id="Odisea" tvg-name="Canal odisea 4k" tvg-logo="https://lo1.in/sp/CANAL ODISEA.png" group-title="CANALES PREMIUM",Canal odisea 4k
+https://sxcce.dpdns.org/live/167197.m3u8
+#EXTINF:-1 tvg-id="Historia" tvg-name="Historia HEVC" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="CANALES PREMIUM",Historia HEVC
+https://sxcce.dpdns.org/live/33744.m3u8
+#EXTINF:-1 tvg-id="Discovery" tvg-name="Discovery channel FHD" tvg-logo="https://sxcce.dpdns.org/logo/bace419ca482c30c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff1%2F2019_Discovery_logo.svg%2F960px-2019_Discovery_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FdcC.png" group-title="CANALES PREMIUM",Discovery channel FHD
+https://sxcce.dpdns.org/live/30917.m3u8
+#EXTINF:-1 tvg-id="La 1 HD" tvg-name="La 1 HEVC" tvg-logo="https://sxcce.dpdns.org/logo/fed2d0da074f795a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb6%2FLa_1_2026.svg%2F500px-La_1_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+1+FHD.png" group-title="CANALES NORMALES",La 1 HEVC
+https://sxcce.dpdns.org/live/33712.m3u8
+#EXTINF:-1 tvg-id="La 2" tvg-name="La 2 HEVC" tvg-logo="https://sxcce.dpdns.org/logo/fccc75c16edf23b7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FLa_2_2026.svg%2F500px-La_2_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+2.png" group-title="CANALES NORMALES",La 2 HEVC
+https://sxcce.dpdns.org/live/33713.m3u8
+#EXTINF:-1 tvg-id="Antena 3 HD" tvg-name="Antena 3 FHD" tvg-logo="https://sxcce.dpdns.org/logo/0e10bc0f97913c11.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FLogo_Antena_3_2025_%2528Naranja%2529.svg%2F960px-Logo_Antena_3_2025_%2528Naranja%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fantena3hd.png" group-title="CANALES NORMALES",Antena 3 FHD
+https://sxcce.dpdns.org/live/30869.m3u8
+#EXTINF:-1 tvg-id="Cuatro HD" tvg-name="Cuatro HEVC" tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="CANALES NORMALES",Cuatro HEVC
+https://sxcce.dpdns.org/live/33715.m3u8
+#EXTINF:-1 tvg-id="Telecinco HD" tvg-name="Telecinco HEVC" tvg-logo="https://sxcce.dpdns.org/logo/f8cf92a925342036.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FTelecinco_2024_Logo.svg%2F960px-Telecinco_2024_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftelecinhd.png" group-title="CANALES NORMALES",Telecinco HEVC
+https://sxcce.dpdns.org/live/33716.m3u8
+#EXTINF:-1 tvg-id="La Sexta HD" tvg-name="La sexta HEVC" tvg-logo="https://i.imgur.com/aKV5voq.png" group-title="CANALES NORMALES",La sexta HEVC
+https://sxcce.dpdns.org/live/33717.m3u8
+#EXTINF:-1 tvg-id="La Séptima" tvg-name="La Septima HD" tvg-logo="http://go4.pw/megaott.mp4" group-title="CANALES NORMALES",La Septima HD
+https://sxcce.dpdns.org/live/1526698.m3u8
+#EXTINF:-1 tvg-id="Canal Sur HD" tvg-name="Canal sur FHD" tvg-logo="https://sxcce.dpdns.org/logo/78c66d328a7c557c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa1%2FAndaluc%25C3%25ADa_TV_2018_logo.svg%2F960px-Andaluc%25C3%25ADa_TV_2018_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FCANAL+SUR.png" group-title="CANALES NORMALES",Canal sur FHD
+https://sxcce.dpdns.org/live/4266.m3u8
+#EXTINF:-1 tvg-id="Canal Cocina" tvg-name="Canal Cocina 4k" tvg-logo="https://i.imgur.com/OYB7lJ0.png" group-title="ESTILO DE VIDA",Canal Cocina 4k
+https://sxcce.dpdns.org/live/1243.m3u8
+#EXTINF:-1 tvg-id="Caza y Pesca HD" tvg-name="Caza y pesca FHD" tvg-logo="https://lo1.in/sp/cazaype.png" group-title="ESTILO DE VIDA",Caza y pesca FHD
+https://sxcce.dpdns.org/live/30920.m3u8
+#EXTINF:-1 tvg-id="Cazavisión" tvg-name="CazaVision FHD" tvg-logo="https://lo1.in/sp/CAZAVISION.png" group-title="ESTILO DE VIDA",CazaVision FHD
+https://sxcce.dpdns.org/live/3229.m3u8
+#EXTINF:-1 tvg-id="Iberalia caza" tvg-name="Iberalia caza FHD" tvg-logo="https://lo1.in/sp/iberalia.png" group-title="ESTILO DE VIDA",Iberalia caza FHD
+https://sxcce.dpdns.org/live/1242.m3u8
+#EXTINF:-1 tvg-id="Iberalia pesca" tvg-name="Iberalia pesca FHD" tvg-logo="https://lo1.in/sp/iberalia.png" group-title="ESTILO DE VIDA",Iberalia pesca FHD
+https://sxcce.dpdns.org/live/1240.m3u8
+#EXTINF:-1 tvg-id="Iberalia TV" tvg-name="Iberalia tv FHD" tvg-logo="https://i.imgur.com/tCoZRnu.png" group-title="ESTILO DE VIDA",Iberalia tv FHD
+https://sxcce.dpdns.org/live/30913.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="7 ANDALUCIA HD" tvg-logo="https://lo1.in/sp/7 HD.png" group-title="OTRAS RESOLUCIONES",7 ANDALUCIA HD
+https://sxcce.dpdns.org/live/12754.m3u8
+#EXTINF:-1 tvg-id="À Punt" tvg-name="A PUNT HD" tvg-logo="https://sxcce.dpdns.org/logo/337c493d36273cdc.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F82%2FLogotip_d%2527%25C3%2580_Punt_%25282017-%2529.svg%2F960px-Logotip_d%2527%25C3%2580_Punt_%25282017-%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FA+PUNT+HD.png" group-title="OTRAS RESOLUCIONES",A PUNT HD
+https://sxcce.dpdns.org/live/4559.m3u8
+#EXTINF:-1 tvg-id="Antena 3 HD" tvg-name="ANTENA 3 HD" tvg-logo="https://sxcce.dpdns.org/logo/0e10bc0f97913c11.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FLogo_Antena_3_2025_%2528Naranja%2529.svg%2F960px-Logo_Antena_3_2025_%2528Naranja%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fantena3hd.png" group-title="OTRAS RESOLUCIONES",ANTENA 3 HD
+https://sxcce.dpdns.org/live/30935.m3u8
+#EXTINF:-1 tvg-id="Atreseries" tvg-name="ATRESSERIES HD" tvg-logo="https://lo1.in/sp/a3ser.png" group-title="OTRAS RESOLUCIONES",ATRESSERIES HD
+https://sxcce.dpdns.org/live/1077.m3u8
+#EXTINF:-1 tvg-id="Be Mad" tvg-name="BE MAD HD" tvg-logo="https://sxcce.dpdns.org/logo/0d44ef96bc920eb2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FBeMad_2022_Logo.svg%2F960px-BeMad_2022_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fbamadd.png" group-title="OTRAS RESOLUCIONES",BE MAD HD
+https://sxcce.dpdns.org/live/30971.m3u8
+#EXTINF:-1 tvg-id="BOM Cine" tvg-name="BOM CINE HD" tvg-logo="https://sxcce.dpdns.org/logo/4a46f6d706933134.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc7%2FLogo-bom.svg%2F960px-Logo-bom.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fbomcnn.png" group-title="OTRAS RESOLUCIONES",BOM CINE HD
+https://sxcce.dpdns.org/live/1075.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CADENA ELITE ESPAÑA HD" tvg-logo="https://lo1.in/sp/cadeesp.png" group-title="OTRAS RESOLUCIONES",CADENA ELITE ESPAÑA HD
+https://sxcce.dpdns.org/live/1070.m3u8
+#EXTINF:-1 tvg-id="24 Horas" tvg-name="CANAL 24 HORAS HD" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="OTRAS RESOLUCIONES",CANAL 24 HORAS HD
+https://sxcce.dpdns.org/live/30933.m3u8
+#EXTINF:-1 tvg-id="Cuatro HD" tvg-name="CUATRO HD" tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="OTRAS RESOLUCIONES",CUATRO HD
+https://sxcce.dpdns.org/live/30936.m3u8
+#EXTINF:-1 tvg-id="Elche 7 TV" tvg-name="ELCHE HD" tvg-logo="https://lo1.in/sp/ELCHE hd.png" group-title="OTRAS RESOLUCIONES",ELCHE HD
+https://sxcce.dpdns.org/live/4560.m3u8
+#EXTINF:-1 tvg-id="Energy" tvg-name="ENERGY HD" tvg-logo="https://sxcce.dpdns.org/logo/33a724af6ab0e912.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FEnergy.svg%2F960px-Energy.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fenrg.png" group-title="OTRAS RESOLUCIONES",ENERGY HD
+https://sxcce.dpdns.org/live/30970.m3u8
+#EXTINF:-1 tvg-id="etb1" tvg-name="ETB 1 HD" tvg-logo="https://sxcce.dpdns.org/logo/56601b3de86d0cd7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FETB1_2022_logo.svg%2F960px-ETB1_2022_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FETB+1.png" group-title="OTRAS RESOLUCIONES",ETB 1 HD
+https://sxcce.dpdns.org/live/1094.m3u8
+#EXTINF:-1 tvg-id="etb2" tvg-name="ETB 2 HD" tvg-logo="https://sxcce.dpdns.org/logo/7258d5106b576ea5.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc4%2FETB2_2022_logo.svg%2F960px-ETB2_2022_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FETB+2.png" group-title="OTRAS RESOLUCIONES",ETB 2 HD
+https://sxcce.dpdns.org/live/1095.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ETB SAT HD" tvg-logo="https://lo1.in/sp/ETB%20SD.png" group-title="OTRAS RESOLUCIONES",ETB SAT HD
+https://sxcce.dpdns.org/live/3232.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FOX NEWS HD" tvg-logo="https://sxcce.dpdns.org/logo/f4059baa62eefce2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F67%2FFox_News_Channel_logo.svg%2F960px-Fox_News_Channel_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FFOX+NEWS.png" group-title="OTRAS RESOLUCIONES",FOX NEWS HD
+https://sxcce.dpdns.org/live/30943.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FRANCE 24 FHD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png" group-title="OTRAS RESOLUCIONES",FRANCE 24 FHD
+https://sxcce.dpdns.org/live/4847.m3u8
+#EXTINF:-1 tvg-id="Iberalia caza" tvg-name="IBERALIA CAZA HD" tvg-logo="https://lo1.in/sp/iberalia.png" group-title="OTRAS RESOLUCIONES",IBERALIA CAZA HD
+https://sxcce.dpdns.org/live/5182.m3u8
+#EXTINF:-1 tvg-id="Iberalia pesca" tvg-name="IBERALIA PESCA HD" tvg-logo="https://lo1.in/sp/iberalia.png" group-title="OTRAS RESOLUCIONES",IBERALIA PESCA HD
+https://sxcce.dpdns.org/live/5183.m3u8
+#EXTINF:-1 tvg-id="Iberalia TV" tvg-name="IBERALIA TV HD" tvg-logo="https://i.imgur.com/tCoZRnu.png" group-title="OTRAS RESOLUCIONES",IBERALIA TV HD
+https://sxcce.dpdns.org/live/30982.m3u8
+#EXTINF:-1 tvg-id="La 1 HD" tvg-name="LA 1 HD" tvg-logo="https://sxcce.dpdns.org/logo/fed2d0da074f795a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb6%2FLa_1_2026.svg%2F500px-La_1_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+1+FHD.png" group-title="OTRAS RESOLUCIONES",LA 1 HD
+https://sxcce.dpdns.org/live/30931.m3u8
+#EXTINF:-1 tvg-id="La 2" tvg-name="LA 2 HD" tvg-logo="https://sxcce.dpdns.org/logo/fccc75c16edf23b7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FLa_2_2026.svg%2F500px-La_2_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+2.png" group-title="OTRAS RESOLUCIONES",LA 2 HD
+https://sxcce.dpdns.org/live/30932.m3u8
+#EXTINF:-1 tvg-id="La Otra" tvg-name="LA OTRA HD" tvg-logo="https://sxcce.dpdns.org/logo/0ba2611e83ab89f8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FLa_Otra_logo_%25282017%2529.svg%2F960px-La_Otra_logo_%25282017%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLa+Otra.png" group-title="OTRAS RESOLUCIONES",LA OTRA HD
+https://sxcce.dpdns.org/live/948405.m3u8
+#EXTINF:-1 tvg-id="La Sexta HD" tvg-name="LA SEXTA HD" tvg-logo="https://i.imgur.com/aKV5voq.png" group-title="OTRAS RESOLUCIONES",LA SEXTA HD
+https://sxcce.dpdns.org/live/30938.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV BAR" tvg-name="M+ #VAMOS BAR HD ( EVENT ONLY )" tvg-logo="https://lo1.in/sp/M+ vamos.png" group-title="OTRAS RESOLUCIONES",M+ #VAMOS BAR HD ( EVENT ONLY )
+https://sxcce.dpdns.org/live/6559.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-name="M+ #VAMOS HD" tvg-logo="https://lo1.in/sp/vamhd.png" group-title="OTRAS RESOLUCIONES",M+ #VAMOS HD
+https://sxcce.dpdns.org/live/30972.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ 2 PLUS HD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ 2 PLUS HD
+https://sxcce.dpdns.org/live/2112.m3u8
+#EXTINF:-1 tvg-id="M+ Originales HD" tvg-name="M+ ORIGINALES HD" tvg-logo="https://lo1.in/sp/M.png" group-title="OTRAS RESOLUCIONES",M+ ORIGINALES HD
+https://sxcce.dpdns.org/live/30956.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus HD" tvg-name="M+ PLUS HD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ PLUS HD
+https://sxcce.dpdns.org/live/2117.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus HD" tvg-name="M+ PLUS HD [BK]" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ PLUS HD [BK]
+https://sxcce.dpdns.org/live/1270280.m3u8
+#EXTINF:-1 tvg-id="Mega" tvg-name="MEGA HD" tvg-logo="https://i.imgur.com/Udrt2eK.png" group-title="OTRAS RESOLUCIONES",MEGA HD
+https://sxcce.dpdns.org/live/1080.m3u8
+#EXTINF:-1 tvg-id="Negocios TV" tvg-name="NEGOCIOS TV HD" tvg-logo="https://i.imgur.com/yNRipxu.png" group-title="OTRAS RESOLUCIONES",NEGOCIOS TV HD
+https://sxcce.dpdns.org/live/187352.m3u8
+#EXTINF:-1 tvg-id="Neox" tvg-name="NEOX HD" tvg-logo="https://sxcce.dpdns.org/logo/a569b8c9737721c6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3c%2FNeox_2023_logo.svg%2F500px-Neox_2023_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fneox.png" group-title="OTRAS RESOLUCIONES",NEOX HD
+https://sxcce.dpdns.org/live/30941.m3u8
+#EXTINF:-1 tvg-id="Solidaria TV España" tvg-name="SOLIDARIA TV ESPAÑA HD" tvg-logo="https://lo1.in/sp/SOLIDARIA.png" group-title="OTRAS RESOLUCIONES",SOLIDARIA TV ESPAÑA HD
+https://sxcce.dpdns.org/live/1085.m3u8
+#EXTINF:-1 tvg-id="Telecinco HD" tvg-name="TELECINCO HD" tvg-logo="https://sxcce.dpdns.org/logo/f8cf92a925342036.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FTelecinco_2024_Logo.svg%2F960px-Telecinco_2024_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftelecinhd.png" group-title="OTRAS RESOLUCIONES",TELECINCO HD
+https://sxcce.dpdns.org/live/30937.m3u8
+#EXTINF:-1 tvg-id="Telemadrid" tvg-name="TELEMADRID HD" tvg-logo="https://sxcce.dpdns.org/logo/0e6da902fd71c8a2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F71%2FTeleMadrid.svg%2F960px-TeleMadrid.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftelemad.png" group-title="OTRAS RESOLUCIONES",TELEMADRID HD
+https://sxcce.dpdns.org/live/1071.m3u8
+#EXTINF:-1 tvg-id="Telesur HD" tvg-name="TELESUR HD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="OTRAS RESOLUCIONES",TELESUR HD
+https://sxcce.dpdns.org/live/30944.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV ANDALUCÍA HD" tvg-logo="https://lo1.in/sp/TV ANDALUCÍA.png" group-title="OTRAS RESOLUCIONES",TV ANDALUCÍA HD
+https://sxcce.dpdns.org/live/1087.m3u8
+#EXTINF:-1 tvg-id="TVG" tvg-name="TV GALICIA HD" tvg-logo="https://lo1.in/sp/TV GALICIA.png" group-title="OTRAS RESOLUCIONES",TV GALICIA HD
+https://sxcce.dpdns.org/live/91877.m3u8
+#EXTINF:-1 tvg-id="TV Melilla" tvg-name="TV MELILLA HD" tvg-logo="https://i.imgur.com/NeaRzwk.png" group-title="OTRAS RESOLUCIONES",TV MELILLA HD
+https://sxcce.dpdns.org/live/92388.m3u8
+#EXTINF:-1 tvg-id="TV3CAT Catalunya" tvg-name="TV3CAT HD" tvg-logo="https://sxcce.dpdns.org/logo/00acadf66368670c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F97%2FTV3CAT.svg%2F960px-TV3CAT.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftv3catt.png" group-title="OTRAS RESOLUCIONES",TV3CAT HD
+https://sxcce.dpdns.org/live/1083.m3u8
+#EXTINF:-1 tvg-id="TVE Internacional Europa" tvg-name="TVE INTERNACIONAL HD" tvg-logo="https://lo1.in/sp/tvinter.png" group-title="OTRAS RESOLUCIONES",TVE INTERNACIONAL HD
+https://sxcce.dpdns.org/live/30934.m3u8
+#EXTINF:-1 tvg-id="XTRM" tvg-name="XTRM HD" tvg-logo="https://sxcce.dpdns.org/logo/818338fd80177a0e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F60%2FXTRM_Espa%25C3%25B1a.png%2F960px-XTRM_Espa%25C3%25B1a.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fxtrm.png" group-title="OTRAS RESOLUCIONES",XTRM HD
+https://sxcce.dpdns.org/live/1082.m3u8
+#EXTINF:-1 tvg-id="Atreseries" tvg-name="ATRESSERIES FHD" tvg-logo="https://lo1.in/sp/atreser.png" group-title="OTRAS RESOLUCIONES",ATRESSERIES FHD
+https://sxcce.dpdns.org/live/1078.m3u8
+#EXTINF:-1 tvg-id="Be Mad" tvg-name="BE MAD FHD" tvg-logo="https://sxcce.dpdns.org/logo/0d44ef96bc920eb2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FBeMad_2022_Logo.svg%2F960px-BeMad_2022_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fbamadd.png" group-title="OTRAS RESOLUCIONES",BE MAD FHD
+https://sxcce.dpdns.org/live/30903.m3u8
+#EXTINF:-1 tvg-id="BOM Cine" tvg-name="BOM CINE FHD" tvg-logo="https://sxcce.dpdns.org/logo/4a46f6d706933134.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc7%2FLogo-bom.svg%2F960px-Logo-bom.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fbomcnn.png" group-title="OTRAS RESOLUCIONES",BOM CINE FHD
+https://sxcce.dpdns.org/live/1076.m3u8
+#EXTINF:-1 tvg-id="24 Horas" tvg-name="CANAL 24 HORAS FHD" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="OTRAS RESOLUCIONES",CANAL 24 HORAS FHD
+https://sxcce.dpdns.org/live/30868.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CMT FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",CMT FHD
+https://sxcce.dpdns.org/live/861605.m3u8
+#EXTINF:-1 tvg-id="Cuatro HD" tvg-name="CUATRO FHD" tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="OTRAS RESOLUCIONES",CUATRO FHD
+https://sxcce.dpdns.org/live/30870.m3u8
+#EXTINF:-1 tvg-id="Energy" tvg-name="ENERGY FHD" tvg-logo="https://sxcce.dpdns.org/logo/33a724af6ab0e912.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FEnergy.svg%2F960px-Energy.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fenrg.png" group-title="OTRAS RESOLUCIONES",ENERGY FHD
+https://sxcce.dpdns.org/live/30902.m3u8
+#EXTINF:-1 tvg-id="EWTN" tvg-name="EWTN FHD" tvg-logo="https://lo1.in/sp/EWTN HD.png" group-title="OTRAS RESOLUCIONES",EWTN FHD
+https://sxcce.dpdns.org/live/5429.m3u8
+#EXTINF:-1 tvg-id="La 1 HD" tvg-name="LA 1 FHD" tvg-logo="https://sxcce.dpdns.org/logo/fed2d0da074f795a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb6%2FLa_1_2026.svg%2F500px-La_1_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+1+FHD.png" group-title="OTRAS RESOLUCIONES",LA 1 FHD
+https://sxcce.dpdns.org/live/30866.m3u8
+#EXTINF:-1 tvg-id="La 2" tvg-name="LA 2 FHD" tvg-logo="https://sxcce.dpdns.org/logo/fccc75c16edf23b7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FLa_2_2026.svg%2F500px-La_2_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+2.png" group-title="OTRAS RESOLUCIONES",LA 2 FHD
+https://sxcce.dpdns.org/live/30867.m3u8
+#EXTINF:-1 tvg-id="La Otra" tvg-name="LA OTRA FHD" tvg-logo="https://sxcce.dpdns.org/logo/0ba2611e83ab89f8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FLa_Otra_logo_%25282017%2529.svg%2F960px-La_Otra_logo_%25282017%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLa+Otra.png" group-title="OTRAS RESOLUCIONES",LA OTRA FHD
+https://sxcce.dpdns.org/live/12753.m3u8
+#EXTINF:-1 tvg-id="La Séptima" tvg-name="LA SÉPTIMA FHD" tvg-logo="http://go4.pw/megaott.mp4" group-title="OTRAS RESOLUCIONES",LA SÉPTIMA FHD
+https://sxcce.dpdns.org/live/1526699.m3u8
+#EXTINF:-1 tvg-id="La Sexta HD" tvg-name="LA SEXTA FHD" tvg-logo="https://i.imgur.com/aKV5voq.png" group-title="OTRAS RESOLUCIONES",LA SEXTA FHD
+https://sxcce.dpdns.org/live/30872.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-name="M+ #VAMOS FHD" tvg-logo="https://lo1.in/sp/vamoss.png" group-title="OTRAS RESOLUCIONES",M+ #VAMOS FHD
+https://sxcce.dpdns.org/live/30904.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ 2 PLUS FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ 2 PLUS FHD
+https://sxcce.dpdns.org/live/2113.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus HD" tvg-name="M+ PLUS FHD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ PLUS FHD
+https://sxcce.dpdns.org/live/1270279.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIESMANÍA FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ SERIESMANÍA FHD
+https://sxcce.dpdns.org/live/1290058.m3u8
+#EXTINF:-1 tvg-id="Mega" tvg-name="MEGA FHD" tvg-logo="https://i.imgur.com/Udrt2eK.png" group-title="OTRAS RESOLUCIONES",MEGA FHD
+https://sxcce.dpdns.org/live/1081.m3u8
+#EXTINF:-1 tvg-id="Navarra TV" tvg-name="NAVARRA TV1 FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",NAVARRA TV1 FHD
+https://sxcce.dpdns.org/live/1290057.m3u8
+#EXTINF:-1 tvg-id="Neox" tvg-name="NEOX FHD" tvg-logo="https://sxcce.dpdns.org/logo/a569b8c9737721c6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3c%2FNeox_2023_logo.svg%2F500px-Neox_2023_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fneox.png" group-title="OTRAS RESOLUCIONES",NEOX FHD
+https://sxcce.dpdns.org/live/30876.m3u8
+#EXTINF:-1 tvg-id="Telecinco HD" tvg-name="TELECINCO FHD" tvg-logo="https://sxcce.dpdns.org/logo/f8cf92a925342036.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FTelecinco_2024_Logo.svg%2F960px-Telecinco_2024_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftelecinhd.png" group-title="OTRAS RESOLUCIONES",TELECINCO FHD
+https://sxcce.dpdns.org/live/30871.m3u8
+#EXTINF:-1 tvg-id="Telemadrid" tvg-name="TELEMADRID FHD" tvg-logo="https://sxcce.dpdns.org/logo/0e6da902fd71c8a2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F71%2FTeleMadrid.svg%2F960px-TeleMadrid.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FTeleMadrid.png" group-title="OTRAS RESOLUCIONES",TELEMADRID FHD
+https://sxcce.dpdns.org/live/210782.m3u8
+#EXTINF:-1 tvg-id="Ten" tvg-name="TEN FHD" tvg-logo="https://i.imgur.com/ZpaeqyN.png" group-title="OTRAS RESOLUCIONES",TEN FHD
+https://sxcce.dpdns.org/live/861604.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TUYA LA JANDA TV HD" tvg-logo="https://lo1.in/sp/tlja.png" group-title="OTRAS RESOLUCIONES",TUYA LA JANDA TV HD
+https://sxcce.dpdns.org/live/1086.m3u8
+#EXTINF:-1 tvg-id="TVG" tvg-name="TV GALICIA FHD" tvg-logo="https://lo1.in/sp/TV GALICIA.png" group-title="OTRAS RESOLUCIONES",TV GALICIA FHD
+https://sxcce.dpdns.org/live/31200.m3u8
+#EXTINF:-1 tvg-id="TV3" tvg-name="TV3 FHD" tvg-logo="https://sxcce.dpdns.org/logo/e07f963761f43b3f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcb%2FTV3.svg%2F960px-TV3.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fsp.png" group-title="OTRAS RESOLUCIONES",TV3 FHD
+https://sxcce.dpdns.org/live/861603.m3u8
+#EXTINF:-1 tvg-id="TV3CAT Catalunya" tvg-name="TV3CAT FHD" tvg-logo="https://sxcce.dpdns.org/logo/00acadf66368670c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F97%2FTV3CAT.svg%2F960px-TV3CAT.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftv3catt.png" group-title="OTRAS RESOLUCIONES",TV3CAT FHD
+https://sxcce.dpdns.org/live/1084.m3u8
+#EXTINF:-1 tvg-id="XTRM" tvg-name="XTRM FHD" tvg-logo="https://sxcce.dpdns.org/logo/818338fd80177a0e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F60%2FXTRM_Espa%25C3%25B1a.png%2F960px-XTRM_Espa%25C3%25B1a.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fxtrm.png" group-title="OTRAS RESOLUCIONES",XTRM FHD
+https://sxcce.dpdns.org/live/1090.m3u8
+#EXTINF:-1 tvg-id="Antena 3 HD" tvg-name="ANTENA 3 HEVC" tvg-logo="https://sxcce.dpdns.org/logo/0e10bc0f97913c11.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FLogo_Antena_3_2025_%2528Naranja%2529.svg%2F960px-Logo_Antena_3_2025_%2528Naranja%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fantena3hd.png" group-title="OTRAS RESOLUCIONES",ANTENA 3 HEVC
+https://sxcce.dpdns.org/live/33714.m3u8
+#EXTINF:-1 tvg-id="Energy" tvg-name="ENERGY HEVC" tvg-logo="https://sxcce.dpdns.org/logo/33a724af6ab0e912.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FEnergy.svg%2F960px-Energy.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fenrg.png" group-title="OTRAS RESOLUCIONES",ENERGY HEVC
+https://sxcce.dpdns.org/live/33733.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-name="M+ #VAMOS HEVC" tvg-logo="https://lo1.in/sp/vamhd.png" group-title="OTRAS RESOLUCIONES",M+ #VAMOS HEVC
+https://sxcce.dpdns.org/live/33734.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ 2 PLUS HEVC" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ 2 PLUS HEVC
+https://sxcce.dpdns.org/live/2115.m3u8
+#EXTINF:-1 tvg-id="M+ Originales HD" tvg-name="M+ ORIGINALES HEVC" tvg-logo="https://lo1.in/sp/M.png" group-title="OTRAS RESOLUCIONES",M+ ORIGINALES HEVC
+https://sxcce.dpdns.org/live/33726.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus HD" tvg-name="M+ PLUS HEVC" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ PLUS HEVC
+https://sxcce.dpdns.org/live/2118.m3u8
+#EXTINF:-1 tvg-id="Antena 3 HD" tvg-name="ANTENA 3 SD" tvg-logo="https://sxcce.dpdns.org/logo/0e10bc0f97913c11.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FLogo_Antena_3_2025_%2528Naranja%2529.svg%2F960px-Logo_Antena_3_2025_%2528Naranja%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fantena3hd.png" group-title="OTRAS RESOLUCIONES",ANTENA 3 SD
+https://sxcce.dpdns.org/live/155055.m3u8
+#EXTINF:-1 tvg-id="Atreseries" tvg-name="ATRESSERIES SD" tvg-logo="https://lo1.in/sp/viajarhd.png" group-title="OTRAS RESOLUCIONES",ATRESSERIES SD
+https://sxcce.dpdns.org/live/155022.m3u8
+#EXTINF:-1 tvg-id="Be Mad" tvg-name="BE MAD SD" tvg-logo="https://sxcce.dpdns.org/logo/0d44ef96bc920eb2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FBeMad_2022_Logo.svg%2F960px-BeMad_2022_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fbamadd.png" group-title="OTRAS RESOLUCIONES",BE MAD SD
+https://sxcce.dpdns.org/live/637.m3u8
+#EXTINF:-1 tvg-id="BOM Cine" tvg-name="BOM CINE SD" tvg-logo="https://sxcce.dpdns.org/logo/4a46f6d706933134.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc7%2FLogo-bom.svg%2F960px-Logo-bom.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fbomcnn.png" group-title="OTRAS RESOLUCIONES",BOM CINE SD
+https://sxcce.dpdns.org/live/631.m3u8
+#EXTINF:-1 tvg-id="24 Horas" tvg-name="CANAL 24 HORAS SD" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="OTRAS RESOLUCIONES",CANAL 24 HORAS SD
+https://sxcce.dpdns.org/live/638.m3u8
+#EXTINF:-1 tvg-id="Canal Extremadura SAT" tvg-name="CANAL EXTREMADURA SAT HD" tvg-logo="https://i.imgur.com/3eWFu7N.png" group-title="OTRAS RESOLUCIONES",CANAL EXTREMADURA SAT HD
+https://sxcce.dpdns.org/live/635.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL PARLAMENTO SD" tvg-logo="https://i.imgur.com/BUO0wH6.png" group-title="OTRAS RESOLUCIONES",CANAL PARLAMENTO SD
+https://sxcce.dpdns.org/live/948413.m3u8
+#EXTINF:-1 tvg-id="Cuatro HD" tvg-name="CUATRO SD" tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="OTRAS RESOLUCIONES",CUATRO SD
+https://sxcce.dpdns.org/live/155054.m3u8
+#EXTINF:-1 tvg-id="Energy" tvg-name="ENERGY SD" tvg-logo="https://sxcce.dpdns.org/logo/33a724af6ab0e912.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FEnergy.svg%2F960px-Energy.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fenrg.png" group-title="OTRAS RESOLUCIONES",ENERGY SD
+https://sxcce.dpdns.org/live/615.m3u8
+#EXTINF:-1 tvg-id="IB3 TV Illes Balears" tvg-name="IB3 GLOBAL FHD" tvg-logo="https://lo1.in/sp/iB3.png" group-title="OTRAS RESOLUCIONES",IB3 GLOBAL FHD
+https://sxcce.dpdns.org/live/5430.m3u8
+#EXTINF:-1 tvg-id="Iberalia caza" tvg-name="IBERALIA CAZA SD" tvg-logo="https://lo1.in/sp/iberalia.png" group-title="OTRAS RESOLUCIONES",IBERALIA CAZA SD
+https://sxcce.dpdns.org/live/1241.m3u8
+#EXTINF:-1 tvg-id="Iberalia pesca" tvg-name="IBERALIA PESCA SD" tvg-logo="https://lo1.in/sp/iberalia.png" group-title="OTRAS RESOLUCIONES",IBERALIA PESCA SD
+https://sxcce.dpdns.org/live/1239.m3u8
+#EXTINF:-1 tvg-id="Iberalia TV" tvg-name="IBERALIA TV SD" tvg-logo="https://i.imgur.com/tCoZRnu.png" group-title="OTRAS RESOLUCIONES",IBERALIA TV SD
+https://sxcce.dpdns.org/live/5185.m3u8
+#EXTINF:-1 tvg-id="La 1 HD" tvg-name="LA 1 SD" tvg-logo="https://sxcce.dpdns.org/logo/fed2d0da074f795a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb6%2FLa_1_2026.svg%2F500px-La_1_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+1+FHD.png" group-title="OTRAS RESOLUCIONES",LA 1 SD
+https://sxcce.dpdns.org/live/155056.m3u8
+#EXTINF:-1 tvg-id="La 2" tvg-name="LA 2 SD" tvg-logo="https://sxcce.dpdns.org/logo/fccc75c16edf23b7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FLa_2_2026.svg%2F500px-La_2_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLA+2+SD.png" group-title="OTRAS RESOLUCIONES",LA 2 SD
+https://sxcce.dpdns.org/live/639.m3u8
+#EXTINF:-1 tvg-id="La Otra" tvg-name="LA OTRA SD" tvg-logo="https://sxcce.dpdns.org/logo/0ba2611e83ab89f8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FLa_Otra_logo_%25282017%2529.svg%2F960px-La_Otra_logo_%25282017%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FLa+Otra.png" group-title="OTRAS RESOLUCIONES",LA OTRA SD
+https://sxcce.dpdns.org/live/948407.m3u8
+#EXTINF:-1 tvg-id="La Séptima" tvg-name="LA SÉPTIMA SD" tvg-logo="http://go4.pw/megaott.mp4" group-title="OTRAS RESOLUCIONES",LA SÉPTIMA SD
+https://sxcce.dpdns.org/live/1526697.m3u8
+#EXTINF:-1 tvg-id="La Sexta HD" tvg-name="LA SEXTA SD" tvg-logo="https://i.imgur.com/aKV5voq.png" group-title="OTRAS RESOLUCIONES",LA SEXTA SD
+https://sxcce.dpdns.org/live/155052.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-name="M+ #VAMOS SD" tvg-logo="https://lo1.in/sp/vamhd.png" group-title="OTRAS RESOLUCIONES",M+ #VAMOS SD
+https://sxcce.dpdns.org/live/155034.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ 2 PLUS SD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ 2 PLUS SD
+https://sxcce.dpdns.org/live/2114.m3u8
+#EXTINF:-1 tvg-id="M+ Originales HD" tvg-name="M+ ORIGINALES SD" tvg-logo="https://lo1.in/sp/M.png" group-title="OTRAS RESOLUCIONES",M+ ORIGINALES SD
+https://sxcce.dpdns.org/live/155051.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus HD" tvg-name="M+ PLUS SD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ PLUS SD
+https://sxcce.dpdns.org/live/2116.m3u8
+#EXTINF:-1 tvg-id="Mega" tvg-name="MEGA SD" tvg-logo="https://i.imgur.com/Udrt2eK.png" group-title="OTRAS RESOLUCIONES",MEGA SD
+https://sxcce.dpdns.org/live/620.m3u8
+#EXTINF:-1 tvg-id="Negocios TV" tvg-name="NEGOCIOS TV SD" tvg-logo="https://i.imgur.com/yNRipxu.png" group-title="OTRAS RESOLUCIONES",NEGOCIOS TV SD
+https://sxcce.dpdns.org/live/632.m3u8
+#EXTINF:-1 tvg-id="Neox" tvg-name="NEOX SD" tvg-logo="https://sxcce.dpdns.org/logo/a569b8c9737721c6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3c%2FNeox_2023_logo.svg%2F500px-Neox_2023_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fneox.png" group-title="OTRAS RESOLUCIONES",NEOX SD
+https://sxcce.dpdns.org/live/629.m3u8
+#EXTINF:-1 tvg-id="Telecinco HD" tvg-name="TELECINCO SD" tvg-logo="https://sxcce.dpdns.org/logo/f8cf92a925342036.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FTelecinco_2024_Logo.svg%2F960px-Telecinco_2024_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftelecinhd.png" group-title="OTRAS RESOLUCIONES",TELECINCO SD
+https://sxcce.dpdns.org/live/155053.m3u8
+#EXTINF:-1 tvg-id="Telemadrid" tvg-name="TELEMADRID SD" tvg-logo="https://sxcce.dpdns.org/logo/0e6da902fd71c8a2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F71%2FTeleMadrid.svg%2F960px-TeleMadrid.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ftelemad.png" group-title="OTRAS RESOLUCIONES",TELEMADRID SD
+https://sxcce.dpdns.org/live/645.m3u8
+#EXTINF:-1 tvg-id="Telesur HD" tvg-name="TELESUR SD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="OTRAS RESOLUCIONES",TELESUR SD
+https://sxcce.dpdns.org/live/12653.m3u8
+#EXTINF:-1 tvg-id="Ten" tvg-name="TEN SD" tvg-logo="https://i.imgur.com/ZpaeqyN.png" group-title="OTRAS RESOLUCIONES",TEN SD
+https://sxcce.dpdns.org/live/948411.m3u8
+#EXTINF:-1 tvg-id="Warner TV HD" tvg-name="WARNER TV" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="OTRAS RESOLUCIONES",WARNER TV
+https://sxcce.dpdns.org/live/948409.m3u8
+#EXTINF:-1 tvg-id="XTRM" tvg-name="XTRM SD" tvg-logo="https://sxcce.dpdns.org/logo/818338fd80177a0e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F60%2FXTRM_Espa%25C3%25B1a.png%2F960px-XTRM_Espa%25C3%25B1a.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fxtrm.png" group-title="OTRAS RESOLUCIONES",XTRM SD
+https://sxcce.dpdns.org/live/623.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ALL FLAMENGO HD" tvg-logo="https://lo1.in/sp/allflaa.png" group-title="OTRAS RESOLUCIONES",ALL FLAMENGO HD
+https://sxcce.dpdns.org/live/5184.m3u8
+#EXTINF:-1 tvg-id="AMC Break" tvg-name="AMC BREAK HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="OTRAS RESOLUCIONES",AMC BREAK HD
+https://sxcce.dpdns.org/live/2095.m3u8
+#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC HD" tvg-logo="https://lo1.in/sp/AMCc.png" group-title="OTRAS RESOLUCIONES",AMC HD
+https://sxcce.dpdns.org/live/30966.m3u8
+#EXTINF:-1 tvg-id="AMC Selekt TV" tvg-name="AMC SELEKT TV HD" tvg-logo="https://lo1.in/sp/AMCc.png" group-title="OTRAS RESOLUCIONES",AMC SELEKT TV HD
+https://sxcce.dpdns.org/live/1290044.m3u8
+#EXTINF:-1 tvg-id="AXN Movies HD" tvg-name="AXN MOVIES HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/AXN_Movies_logo.svg/revision/latest/scale-to-width-down/512" group-title="OTRAS RESOLUCIONES",AXN MOVIES HD
+https://sxcce.dpdns.org/live/30961.m3u8
+#EXTINF:-1 tvg-id="AXN HD" tvg-name="AXN VOS HD" tvg-logo="https://lo1.in/sp/AXN VOS.png" group-title="OTRAS RESOLUCIONES",AXN VOS HD
+https://sxcce.dpdns.org/live/30960.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AXN WHITE HD" tvg-logo="https://lo1.in/sp/AXN VOS.png" group-title="OTRAS RESOLUCIONES",AXN WHITE HD
+https://sxcce.dpdns.org/live/1290047.m3u8
+#EXTINF:-1 tvg-id="Calle 13 HD" tvg-name="CALLE 13 HD" tvg-logo="https://lo1.in/sp/CALLE 13.png" group-title="OTRAS RESOLUCIONES",CALLE 13 HD
+https://sxcce.dpdns.org/live/30968.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL DECASA HD" tvg-logo="https://lo1.in/sp/CANAL DECASA.png" group-title="OTRAS RESOLUCIONES",CANAL DECASA HD
+https://sxcce.dpdns.org/live/30965.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL ORBE 21 HD" tvg-logo="https://i.imgur.com/USD6Wn8.png" group-title="OTRAS RESOLUCIONES",CANAL ORBE 21 HD
+https://sxcce.dpdns.org/live/1290046.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL PANDA HD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",CANAL PANDA HD
+https://sxcce.dpdns.org/live/1290048.m3u8
+#EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-name="CANAL SUR A HD" tvg-logo="https://lo1.in/sp/CANAL SUR.png" group-title="OTRAS RESOLUCIONES",CANAL SUR A HD
+https://sxcce.dpdns.org/live/30942.m3u8
+#EXTINF:-1 tvg-id="Canal Sur HD" tvg-name="CANAL SUR HD" tvg-logo="https://sxcce.dpdns.org/logo/78c66d328a7c557c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa1%2FAndaluc%25C3%25ADa_TV_2018_logo.svg%2F960px-Andaluc%25C3%25ADa_TV_2018_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FCANAL+SUR.png" group-title="OTRAS RESOLUCIONES",CANAL SUR HD
+https://sxcce.dpdns.org/live/187349.m3u8
+#EXTINF:-1 tvg-id="Comedy Central HD" tvg-name="COMEDY CENTRAL HD" tvg-logo="https://sxcce.dpdns.org/logo/b7cb2ea126d629a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FComedy_Central_2018.svg%2F960px-Comedy_Central_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FCOMEDY+CENTRAL.png" group-title="OTRAS RESOLUCIONES",COMEDY CENTRAL HD
+https://sxcce.dpdns.org/live/30964.m3u8
+#EXTINF:-1 tvg-id="Cosmo HD" tvg-name="COSMO HD" tvg-logo="https://i.imgur.com/L2KKKuB.png" group-title="OTRAS RESOLUCIONES",COSMO HD
+https://sxcce.dpdns.org/live/30967.m3u8
+#EXTINF:-1 tvg-id="DARK" tvg-name="DARK HD" tvg-logo="https://i.imgur.com/IMHaDHN.png" group-title="OTRAS RESOLUCIONES",DARK HD
+https://sxcce.dpdns.org/live/187819.m3u8
+#EXTINF:-1 tvg-id="Dreamworks HD" tvg-name="DREAMWORKS HD" tvg-logo="https://sxcce.dpdns.org/logo/25c347a3078e7224.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Ffr%2Fthumb%2F5%2F55%2F960px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png%2F330px-1024px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDREAMWORKS.png" group-title="OTRAS RESOLUCIONES",DREAMWORKS HD
+https://sxcce.dpdns.org/live/156258.m3u8
+#EXTINF:-1 tvg-id="Canal Hollywood HD" tvg-name="HOLLYWOOD HD" tvg-logo="https://i.imgur.com/1j7cT2I.png" group-title="OTRAS RESOLUCIONES",HOLLYWOOD HD
+https://sxcce.dpdns.org/live/30952.m3u8
+#EXTINF:-1 tvg-id="Nova" tvg-name="NOVA HD" tvg-logo="https://i.imgur.com/Vx1F4o5.png" group-title="OTRAS RESOLUCIONES",NOVA HD
+https://sxcce.dpdns.org/live/30940.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PARAMOUNT CHANNEL HD" tvg-logo="https://lo1.in/fr/prmtchh.png" group-title="OTRAS RESOLUCIONES",PARAMOUNT CHANNEL HD
+https://sxcce.dpdns.org/live/30955.m3u8
+#EXTINF:-1 tvg-id="Somos" tvg-name="SOMOS HD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="OTRAS RESOLUCIONES",SOMOS HD
+https://sxcce.dpdns.org/live/1198.m3u8
+#EXTINF:-1 tvg-id="STAR Channel HD" tvg-name="STAR CHANNEL HD" tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="OTRAS RESOLUCIONES",STAR CHANNEL HD
+https://sxcce.dpdns.org/live/30958.m3u8
+#EXTINF:-1 tvg-id="Sundance TV" tvg-name="SUNDANCE HD" tvg-logo="https://lo1.in/sp/SUNDANCE.png" group-title="OTRAS RESOLUCIONES",SUNDANCE HD
+https://sxcce.dpdns.org/live/30963.m3u8
+#EXTINF:-1 tvg-id="SciFi HD" tvg-name="SYFY HD" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="OTRAS RESOLUCIONES",SYFY HD
+https://sxcce.dpdns.org/live/30962.m3u8
+#EXTINF:-1 tvg-id="TCM HD" tvg-name="TCM HD" tvg-logo="https://i.imgur.com/juCNJxd.png" group-title="OTRAS RESOLUCIONES",TCM HD
+https://sxcce.dpdns.org/live/30953.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT HD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="OTRAS RESOLUCIONES",TNT HD
+https://sxcce.dpdns.org/live/30954.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ALL FLAMENGO FHD" tvg-logo="https://lo1.in/sp/allflaa.png" group-title="OTRAS RESOLUCIONES",ALL FLAMENGO FHD
+https://sxcce.dpdns.org/live/1232.m3u8
+#EXTINF:-1 tvg-id="AMC Crime" tvg-name="AMC Crime FHD" tvg-logo="https://i.imgur.com/g8zMKwk.png" group-title="OTRAS RESOLUCIONES",AMC Crime FHD
+https://sxcce.dpdns.org/live/210785.m3u8
+#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC FHD" tvg-logo="https://lo1.in/sp/AMCc.png" group-title="OTRAS RESOLUCIONES",AMC FHD
+https://sxcce.dpdns.org/live/30898.m3u8
+#EXTINF:-1 tvg-id="Calle 13 HD" tvg-name="CALLE 13 FHD" tvg-logo="https://lo1.in/sp/CALLE 13.png" group-title="OTRAS RESOLUCIONES",CALLE 13 FHD
+https://sxcce.dpdns.org/live/30900.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL DECASA FHD" tvg-logo="https://lo1.in/sp/CANAL DECASA.png" group-title="OTRAS RESOLUCIONES",CANAL DECASA FHD
+https://sxcce.dpdns.org/live/30897.m3u8
+#EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-name="CANAL SUR A FHD" tvg-logo="https://lo1.in/sp/CANAL SUR.png" group-title="OTRAS RESOLUCIONES",CANAL SUR A FHD
+https://sxcce.dpdns.org/live/30877.m3u8
+#EXTINF:-1 tvg-id="CMM TV" tvg-name="CMM FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",CMM FHD
+https://sxcce.dpdns.org/live/1215635.m3u8
+#EXTINF:-1 tvg-id="Comedy Central HD" tvg-name="COMEDY CENTRAL FHD" tvg-logo="https://sxcce.dpdns.org/logo/b7cb2ea126d629a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FComedy_Central_2018.svg%2F960px-Comedy_Central_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FCOMEDY+CENTRAL.png" group-title="OTRAS RESOLUCIONES",COMEDY CENTRAL FHD
+https://sxcce.dpdns.org/live/30896.m3u8
+#EXTINF:-1 tvg-id="Cosmo HD" tvg-name="COSMO FHD" tvg-logo="https://i.imgur.com/L2KKKuB.png" group-title="OTRAS RESOLUCIONES",COSMO FHD
+https://sxcce.dpdns.org/live/30899.m3u8
+#EXTINF:-1 tvg-id="DARK" tvg-name="DARK FHD" tvg-logo="https://i.imgur.com/IMHaDHN.png" group-title="OTRAS RESOLUCIONES",DARK FHD
+https://sxcce.dpdns.org/live/187818.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DE TELENOVELAS FHD" tvg-logo="https://lo1.in/sp/tlnovee.png" group-title="OTRAS RESOLUCIONES",DE TELENOVELAS FHD
+https://sxcce.dpdns.org/live/1237.m3u8
+#EXTINF:-1 tvg-id="Dreamworks HD" tvg-name="DREAMWORKS FHD" tvg-logo="https://sxcce.dpdns.org/logo/25c347a3078e7224.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Ffr%2Fthumb%2F5%2F55%2F960px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png%2F330px-1024px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDREAMWORKS.png" group-title="OTRAS RESOLUCIONES",DREAMWORKS FHD
+https://sxcce.dpdns.org/live/156260.m3u8
+#EXTINF:-1 tvg-id="Escapa TV" tvg-name="ESCAPA TV FHD" tvg-logo="https://lo1.in/sp/ESCAP TV FHD.png" group-title="OTRAS RESOLUCIONES",ESCAPA TV FHD
+https://sxcce.dpdns.org/live/1235.m3u8
+#EXTINF:-1 tvg-id="Canal Hollywood HD" tvg-name="HOLLYWOOD FHD" tvg-logo="https://i.imgur.com/1j7cT2I.png" group-title="OTRAS RESOLUCIONES",HOLLYWOOD FHD
+https://sxcce.dpdns.org/live/30885.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MALAGA FHD" tvg-logo="https://lo1.in/sp/malagatv.png" group-title="OTRAS RESOLUCIONES",MALAGA FHD
+https://sxcce.dpdns.org/live/1234.m3u8
+#EXTINF:-1 tvg-id="Moto ADV" tvg-name="MOTO ADTV FHD" tvg-logo="https://lo1.in/sp/MOTO ADTV FHD.png" group-title="OTRAS RESOLUCIONES",MOTO ADTV FHD
+https://sxcce.dpdns.org/live/1233.m3u8
+#EXTINF:-1 tvg-id="Nova" tvg-name="NOVA FHD" tvg-logo="https://i.imgur.com/Vx1F4o5.png" group-title="OTRAS RESOLUCIONES",NOVA FHD
+https://sxcce.dpdns.org/live/30875.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PARAMOUNT CHANNEL FHD" tvg-logo="https://lo1.in/fr/prmtchh.png" group-title="OTRAS RESOLUCIONES",PARAMOUNT CHANNEL FHD
+https://sxcce.dpdns.org/live/30888.m3u8
+#EXTINF:-1 tvg-id="Somos" tvg-name="SOMOS FHD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="OTRAS RESOLUCIONES",SOMOS FHD
+https://sxcce.dpdns.org/live/210783.m3u8
+#EXTINF:-1 tvg-id="STAR Channel HD" tvg-name="STAR CHANNEL FHD" tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="OTRAS RESOLUCIONES",STAR CHANNEL FHD
+https://sxcce.dpdns.org/live/30891.m3u8
+#EXTINF:-1 tvg-id="Sundance TV" tvg-name="SUNDANCE FHD" tvg-logo="https://lo1.in/sp/SUNDANCE.png" group-title="OTRAS RESOLUCIONES",SUNDANCE FHD
+https://sxcce.dpdns.org/live/30895.m3u8
+#EXTINF:-1 tvg-id="Surf Channel" tvg-name="SURF CHANNEL FHD" tvg-logo="https://lo1.in/sp/surf.png" group-title="OTRAS RESOLUCIONES",SURF CHANNEL FHD
+https://sxcce.dpdns.org/live/1230.m3u8
+#EXTINF:-1 tvg-id="SciFi HD" tvg-name="SYFY FHD" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="OTRAS RESOLUCIONES",SYFY FHD
+https://sxcce.dpdns.org/live/30894.m3u8
+#EXTINF:-1 tvg-id="TCM HD" tvg-name="TCM FHD" tvg-logo="https://i.imgur.com/juCNJxd.png" group-title="OTRAS RESOLUCIONES",TCM FHD
+https://sxcce.dpdns.org/live/30886.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT FHD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="OTRAS RESOLUCIONES",TNT FHD
+https://sxcce.dpdns.org/live/30887.m3u8
+#EXTINF:-1 tvg-id="Dreamworks HD" tvg-name="DREAMWORKS HEVC" tvg-logo="https://sxcce.dpdns.org/logo/25c347a3078e7224.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Ffr%2Fthumb%2F5%2F55%2F960px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png%2F330px-1024px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDREAMWORKS.png" group-title="OTRAS RESOLUCIONES",DREAMWORKS HEVC
+https://sxcce.dpdns.org/live/156259.m3u8
+#EXTINF:-1 tvg-id="Canal Hollywood HD" tvg-name="HOLLYWOOD HEVC" tvg-logo="https://i.imgur.com/1j7cT2I.png" group-title="OTRAS RESOLUCIONES",HOLLYWOOD HEVC
+https://sxcce.dpdns.org/live/33723.m3u8
+#EXTINF:-1 tvg-id="STAR Channel HD" tvg-name="STAR CHANNEL HEVC" tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="OTRAS RESOLUCIONES",STAR CHANNEL HEVC
+https://sxcce.dpdns.org/live/33728.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT HEVC" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="OTRAS RESOLUCIONES",TNT HEVC
+https://sxcce.dpdns.org/live/33724.m3u8
+#EXTINF:-1 tvg-id="AMC Break" tvg-name="AMC BREAK SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="OTRAS RESOLUCIONES",AMC BREAK SD
+https://sxcce.dpdns.org/live/2094.m3u8
+#EXTINF:-1 tvg-id="AMC Crime" tvg-name="AMC CRIME SD" tvg-logo="https://i.imgur.com/g8zMKwk.png" group-title="OTRAS RESOLUCIONES",AMC CRIME SD
+https://sxcce.dpdns.org/live/2093.m3u8
+#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC SD" tvg-logo="https://lo1.in/sp/AMCc.png" group-title="OTRAS RESOLUCIONES",AMC SD
+https://sxcce.dpdns.org/live/155043.m3u8
+#EXTINF:-1 tvg-id="AXN Movies HD" tvg-name="AXN MOVIES SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/AXN_Movies_logo.svg/revision/latest/scale-to-width-down/512" group-title="OTRAS RESOLUCIONES",AXN MOVIES SD
+https://sxcce.dpdns.org/live/155042.m3u8
+#EXTINF:-1 tvg-id="AXN HD" tvg-name="AXN VOS SD" tvg-logo="https://lo1.in/sp/AXN VOS.png" group-title="OTRAS RESOLUCIONES",AXN VOS SD
+https://sxcce.dpdns.org/live/155048.m3u8
+#EXTINF:-1 tvg-id="Calle 13 HD" tvg-name="CALLE 13 SD" tvg-logo="https://lo1.in/sp/CALLE 13.png" group-title="OTRAS RESOLUCIONES",CALLE 13 SD
+https://sxcce.dpdns.org/live/155045.m3u8
+#EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-name="CANAL SUR A SD" tvg-logo="https://lo1.in/sp/casudlcia.png" group-title="OTRAS RESOLUCIONES",CANAL SUR A SD
+https://sxcce.dpdns.org/live/634.m3u8
+#EXTINF:-1 tvg-id="Comedy Central HD" tvg-name="COMEDY CENTRAL SD" tvg-logo="https://sxcce.dpdns.org/logo/b7cb2ea126d629a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FComedy_Central_2018.svg%2F960px-Comedy_Central_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FCOMEDY+CENTRAL.png" group-title="OTRAS RESOLUCIONES",COMEDY CENTRAL SD
+https://sxcce.dpdns.org/live/155046.m3u8
+#EXTINF:-1 tvg-id="Cosmo HD" tvg-name="COSMO SD" tvg-logo="https://i.imgur.com/L2KKKuB.png" group-title="OTRAS RESOLUCIONES",COSMO SD
+https://sxcce.dpdns.org/live/155044.m3u8
+#EXTINF:-1 tvg-id="DARK" tvg-name="DARK SD" tvg-logo="https://i.imgur.com/IMHaDHN.png" group-title="OTRAS RESOLUCIONES",DARK SD
+https://sxcce.dpdns.org/live/630.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DE TELENOVELAS HD" tvg-logo="https://lo1.in/sp/tlnovee.png" group-title="OTRAS RESOLUCIONES",DE TELENOVELAS HD
+https://sxcce.dpdns.org/live/1236.m3u8
+#EXTINF:-1 tvg-id="Dreamworks HD" tvg-name="DREAMWORKS SD" tvg-logo="https://sxcce.dpdns.org/logo/25c347a3078e7224.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Ffr%2Fthumb%2F5%2F55%2F960px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png%2F330px-1024px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDREAMWORKS.png" group-title="OTRAS RESOLUCIONES",DREAMWORKS SD
+https://sxcce.dpdns.org/live/155057.m3u8
+#EXTINF:-1 tvg-id="Canal Hollywood HD" tvg-name="HOLLYWOOD SD" tvg-logo="https://i.imgur.com/1j7cT2I.png" group-title="OTRAS RESOLUCIONES",HOLLYWOOD SD
+https://sxcce.dpdns.org/live/155036.m3u8
+#EXTINF:-1 tvg-id="Nova" tvg-name="NOVA SD" tvg-logo="https://i.imgur.com/Vx1F4o5.png" group-title="OTRAS RESOLUCIONES",NOVA SD
+https://sxcce.dpdns.org/live/627.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PARAMOUNT CHANNEL SD" tvg-logo="https://lo1.in/fr/prmtchh.png" group-title="OTRAS RESOLUCIONES",PARAMOUNT CHANNEL SD
+https://sxcce.dpdns.org/live/626.m3u8
+#EXTINF:-1 tvg-id="Somos" tvg-name="SOMOS SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="OTRAS RESOLUCIONES",SOMOS SD
+https://sxcce.dpdns.org/live/625.m3u8
+#EXTINF:-1 tvg-id="STAR Channel HD" tvg-name="STAR CHANNEL SD" tvg-logo="https://sxcce.dpdns.org/logo/cb0303c93a68c52f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F89%2FStar_Channel_2020.svg%2F960px-Star_Channel_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FSTAR+CHANNEL.png" group-title="OTRAS RESOLUCIONES",STAR CHANNEL SD
+https://sxcce.dpdns.org/live/155049.m3u8
+#EXTINF:-1 tvg-id="Sundance TV" tvg-name="SUNDANCE SD" tvg-logo="https://lo1.in/sp/SUNDANCE.png" group-title="OTRAS RESOLUCIONES",SUNDANCE SD
+https://sxcce.dpdns.org/live/624.m3u8
+#EXTINF:-1 tvg-id="SciFi HD" tvg-name="SYFY SD" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="OTRAS RESOLUCIONES",SYFY SD
+https://sxcce.dpdns.org/live/155041.m3u8
+#EXTINF:-1 tvg-id="TCM HD" tvg-name="TCM SD" tvg-logo="https://i.imgur.com/juCNJxd.png" group-title="OTRAS RESOLUCIONES",TCM SD
+https://sxcce.dpdns.org/live/155037.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT SD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="OTRAS RESOLUCIONES",TNT SD
+https://sxcce.dpdns.org/live/155047.m3u8
+#EXTINF:-1 tvg-id="Aragón TV" tvg-name="ARAGON TV HD" tvg-logo="https://i.imgur.com/6YSi1zW.png" group-title="OTRAS RESOLUCIONES",ARAGON TV HD
+https://sxcce.dpdns.org/live/134146.m3u8
+#EXTINF:-1 tvg-id="AMC Break" tvg-name="BLAZE HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="OTRAS RESOLUCIONES",BLAZE HD
+https://sxcce.dpdns.org/live/1290029.m3u8
+#EXTINF:-1 tvg-id="Canal Cocina" tvg-name="CANAL COCINA HD" tvg-logo="https://i.imgur.com/OYB7lJ0.png" group-title="OTRAS RESOLUCIONES",CANAL COCINA HD
+https://sxcce.dpdns.org/live/30989.m3u8
+#EXTINF:-1 tvg-id="Odisea" tvg-name="CANAL ODISEA HD" tvg-logo="https://lo1.in/sp/CANAL ODISEA.png" group-title="OTRAS RESOLUCIONES",CANAL ODISEA HD
+https://sxcce.dpdns.org/live/31199.m3u8
+#EXTINF:-1 tvg-id="Caza y Pesca HD" tvg-name="CAZA & PESCA  HD" tvg-logo="https://lo1.in/sp/cazaype.png" group-title="OTRAS RESOLUCIONES",CAZA & PESCA  HD
+https://sxcce.dpdns.org/live/30988.m3u8
+#EXTINF:-1 tvg-id="Cazavisión" tvg-name="CAZAVISION HD" tvg-logo="https://lo1.in/sp/CAZAVISION.png" group-title="OTRAS RESOLUCIONES",CAZAVISION HD
+https://sxcce.dpdns.org/live/3230.m3u8
+#EXTINF:-1 tvg-id="Clan" tvg-name="CLAN TVE HD" tvg-logo="https://lo1.in/sp/clantv.png" group-title="OTRAS RESOLUCIONES",CLAN TVE HD
+https://sxcce.dpdns.org/live/30939.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CRIMEN+ INVESTIGACION HD" tvg-logo="https://lo1.in/sp/CRIMEN INVESTIGACION.png" group-title="OTRAS RESOLUCIONES",CRIMEN+ INVESTIGACION HD
+https://sxcce.dpdns.org/live/30987.m3u8
+#EXTINF:-1 tvg-id="Discovery" tvg-name="DISCOVERY CHANNEL HD" tvg-logo="https://sxcce.dpdns.org/logo/bace419ca482c30c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff1%2F2019_Discovery_logo.svg%2F960px-2019_Discovery_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FdcC.png" group-title="OTRAS RESOLUCIONES",DISCOVERY CHANNEL HD
+https://sxcce.dpdns.org/live/30985.m3u8
+#EXTINF:-1 tvg-id="Divinity" tvg-name="DIVINITY HD" tvg-logo="https://sxcce.dpdns.org/logo/66dca07cda4981a0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FDivinity.svg%2F960px-Divinity.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDIVINITY.png" group-title="OTRAS RESOLUCIONES",DIVINITY HD
+https://sxcce.dpdns.org/live/30969.m3u8
+#EXTINF:-1 tvg-id="DKISS" tvg-name="DKISS HD" tvg-logo="https://sxcce.dpdns.org/logo/8a05f91a8152a2cc.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FDKISS_2019_logo.svg%2F960px-DKISS_2019_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDKISS.png" group-title="OTRAS RESOLUCIONES",DKISS HD
+https://sxcce.dpdns.org/live/98859.m3u8
+#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX HD" tvg-logo="https://i.imgur.com/En2sLlW.png" group-title="OTRAS RESOLUCIONES",DMAX HD
+https://sxcce.dpdns.org/live/1072.m3u8
+#EXTINF:-1 tvg-id="Factoría de Ficción" tvg-name="FACTORIA DE FICCION HD" tvg-logo="https://sxcce.dpdns.org/logo/0f9c6972c1ad539b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FFDF_2012.png%2F500px-FDF_2012.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ffacdf.png" group-title="OTRAS RESOLUCIONES",FACTORIA DE FICCION HD
+https://sxcce.dpdns.org/live/30986.m3u8
+#EXTINF:-1 tvg-id="Historia" tvg-name="HISTORIA HD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="OTRAS RESOLUCIONES",HISTORIA HD
+https://sxcce.dpdns.org/live/30991.m3u8
+#EXTINF:-1 tvg-id="M+ Documentales HD" tvg-name="M+ DOCUMENTALES HD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ DOCUMENTALES HD
+https://sxcce.dpdns.org/live/1290030.m3u8
+#EXTINF:-1 tvg-id="Nat Geo Wild HD" tvg-name="NAT GEO WILD HD" tvg-logo="https://lo1.in/fr/Nat geo wild HD.png" group-title="OTRAS RESOLUCIONES",NAT GEO WILD HD
+https://sxcce.dpdns.org/live/30983.m3u8
+#EXTINF:-1 tvg-id="National Geographic HD" tvg-name="NAT GEOGRAPHIC HD" tvg-logo="https://lo1.in/fr/Nat geo HD.png" group-title="OTRAS RESOLUCIONES",NAT GEOGRAPHIC HD
+https://sxcce.dpdns.org/live/30984.m3u8
+#EXTINF:-1 tvg-id="Aragón TV" tvg-name="ARAGON TV FHD" tvg-logo="https://i.imgur.com/6YSi1zW.png" group-title="OTRAS RESOLUCIONES",ARAGON TV FHD
+https://sxcce.dpdns.org/live/30873.m3u8
+#EXTINF:-1 tvg-id="AMC Break" tvg-name="BLAZE FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="OTRAS RESOLUCIONES",BLAZE FHD
+https://sxcce.dpdns.org/live/1290028.m3u8
+#EXTINF:-1 tvg-id="Canal Cocina" tvg-name="CANAL COCINA FHD" tvg-logo="https://i.imgur.com/OYB7lJ0.png" group-title="OTRAS RESOLUCIONES",CANAL COCINA FHD
+https://sxcce.dpdns.org/live/30921.m3u8
+#EXTINF:-1 tvg-id="Odisea" tvg-name="CANAL ODISEA FHD" tvg-logo="https://lo1.in/sp/CANAL ODISEA.png" group-title="OTRAS RESOLUCIONES",CANAL ODISEA FHD
+https://sxcce.dpdns.org/live/30914.m3u8
+#EXTINF:-1 tvg-id="Clan" tvg-name="CLAN TVE FHD" tvg-logo="https://lo1.in/sp/clantv.png" group-title="OTRAS RESOLUCIONES",CLAN TVE FHD
+https://sxcce.dpdns.org/live/30874.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CRIMEN INVESTIGACION FHD" tvg-logo="https://lo1.in/sp/CRIMEN INVESTIGACION.png" group-title="OTRAS RESOLUCIONES",CRIMEN INVESTIGACION FHD
+https://sxcce.dpdns.org/live/30919.m3u8
+#EXTINF:-1 tvg-id="Divinity" tvg-name="DIVINITY FHD" tvg-logo="https://sxcce.dpdns.org/logo/66dca07cda4981a0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FDivinity.svg%2F960px-Divinity.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDIVINITY.png" group-title="OTRAS RESOLUCIONES",DIVINITY FHD
+https://sxcce.dpdns.org/live/30901.m3u8
+#EXTINF:-1 tvg-id="DKISS" tvg-name="DKISS FHD" tvg-logo="https://sxcce.dpdns.org/logo/8a05f91a8152a2cc.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FDKISS_2019_logo.svg%2F960px-DKISS_2019_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDKISS.png" group-title="OTRAS RESOLUCIONES",DKISS FHD
+https://sxcce.dpdns.org/live/98858.m3u8
+#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX FHD" tvg-logo="https://i.imgur.com/En2sLlW.png" group-title="OTRAS RESOLUCIONES",DMAX FHD
+https://sxcce.dpdns.org/live/1074.m3u8
+#EXTINF:-1 tvg-id="Factoría de Ficción" tvg-name="FACTORIA DE FICCION FHD" tvg-logo="https://sxcce.dpdns.org/logo/0f9c6972c1ad539b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FFDF_2012.png%2F500px-FDF_2012.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ffacdf.png" group-title="OTRAS RESOLUCIONES",FACTORIA DE FICCION FHD
+https://sxcce.dpdns.org/live/30918.m3u8
+#EXTINF:-1 tvg-id="Historia" tvg-name="HISTORIA FHD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="OTRAS RESOLUCIONES",HISTORIA FHD
+https://sxcce.dpdns.org/live/30922.m3u8
+#EXTINF:-1 tvg-id="National Geographic HD" tvg-name="NAT GEOGRAPHIC FHD" tvg-logo="https://lo1.in/fr/Nat geo HD.png" group-title="OTRAS RESOLUCIONES",NAT GEOGRAPHIC FHD
+https://sxcce.dpdns.org/live/30916.m3u8
+#EXTINF:-1 tvg-id="Caza y Pesca HD" tvg-name="CAZA & PESCA HEVC" tvg-logo="https://lo1.in/sp/cazaype.png" group-title="OTRAS RESOLUCIONES",CAZA & PESCA HEVC
+https://sxcce.dpdns.org/live/33743.m3u8
+#EXTINF:-1 tvg-id="Clan" tvg-name="CLAN TVE HEVC" tvg-logo="https://lo1.in/sp/clantv.png" group-title="OTRAS RESOLUCIONES",CLAN TVE HEVC
+https://sxcce.dpdns.org/live/33718.m3u8
+#EXTINF:-1 tvg-id="Aragón TV" tvg-name="ARAGON TV SD" tvg-logo="https://i.imgur.com/6YSi1zW.png" group-title="OTRAS RESOLUCIONES",ARAGON TV SD
+https://sxcce.dpdns.org/live/636.m3u8
+#EXTINF:-1 tvg-id="Canal Cocina" tvg-name="CANAL COCINA SD" tvg-logo="https://i.imgur.com/OYB7lJ0.png" group-title="OTRAS RESOLUCIONES",CANAL COCINA SD
+https://sxcce.dpdns.org/live/617.m3u8
+#EXTINF:-1 tvg-id="Odisea" tvg-name="CANAL ODISEA SD" tvg-logo="https://lo1.in/sp/odisea0.png" group-title="OTRAS RESOLUCIONES",CANAL ODISEA SD
+https://sxcce.dpdns.org/live/619.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CAZA Y PESCA SD" tvg-logo="https://i.imgur.com/hXL0Fvj.png" group-title="OTRAS RESOLUCIONES",CAZA Y PESCA SD
+https://sxcce.dpdns.org/live/155025.m3u8
+#EXTINF:-1 tvg-id="Clan" tvg-name="CLAN TVE SD" tvg-logo="https://lo1.in/sp/clantv.png" group-title="OTRAS RESOLUCIONES",CLAN TVE SD
+https://sxcce.dpdns.org/live/633.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CRIMEN+ INVESTIGACIÓN SD" tvg-logo="https://i.imgur.com/g8zMKwk.png" group-title="OTRAS RESOLUCIONES",CRIMEN+ INVESTIGACIÓN SD
+https://sxcce.dpdns.org/live/622.m3u8
+#EXTINF:-1 tvg-id="Discovery" tvg-name="DISCOVERY CHANNEL SD" tvg-logo="https://sxcce.dpdns.org/logo/bace419ca482c30c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff1%2F2019_Discovery_logo.svg%2F960px-2019_Discovery_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FdcC.png" group-title="OTRAS RESOLUCIONES",DISCOVERY CHANNEL SD
+https://sxcce.dpdns.org/live/621.m3u8
+#EXTINF:-1 tvg-id="Divinity" tvg-name="DIVINITY SD" tvg-logo="https://sxcce.dpdns.org/logo/66dca07cda4981a0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FDivinity.svg%2F960px-Divinity.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDIVINITY.png" group-title="OTRAS RESOLUCIONES",DIVINITY SD
+https://sxcce.dpdns.org/live/628.m3u8
+#EXTINF:-1 tvg-id="DKISS" tvg-name="DKISS SD" tvg-logo="https://sxcce.dpdns.org/logo/8a05f91a8152a2cc.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FDKISS_2019_logo.svg%2F960px-DKISS_2019_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FDKISS.png" group-title="OTRAS RESOLUCIONES",DKISS SD
+https://sxcce.dpdns.org/live/5744.m3u8
+#EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX SD" tvg-logo="https://i.imgur.com/En2sLlW.png" group-title="OTRAS RESOLUCIONES",DMAX SD
+https://sxcce.dpdns.org/live/12652.m3u8
+#EXTINF:-1 tvg-id="Factoría de Ficción" tvg-name="FACTORIA DE FICCION SD" tvg-logo="https://sxcce.dpdns.org/logo/0f9c6972c1ad539b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FFDF_2012.png%2F500px-FDF_2012.png&f=https%3A%2F%2Flo1.in%2Fsp%2Ffacdf.png" group-title="OTRAS RESOLUCIONES",FACTORIA DE FICCION SD
+https://sxcce.dpdns.org/live/647.m3u8
+#EXTINF:-1 tvg-id="Historia" tvg-name="HISTORIA SD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="OTRAS RESOLUCIONES",HISTORIA SD
+https://sxcce.dpdns.org/live/618.m3u8
+#EXTINF:-1 tvg-id="M+ Documentales HD" tvg-name="M+ DOCUMENTALES SD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ DOCUMENTALES SD
+https://sxcce.dpdns.org/live/948410.m3u8
+#EXTINF:-1 tvg-id="Nat Geo Wild HD" tvg-name="NAT GEO WILD SD" tvg-logo="https://lo1.in/fr/Nat geo wild HD.png" group-title="OTRAS RESOLUCIONES",NAT GEO WILD SD
+https://sxcce.dpdns.org/live/155023.m3u8
+#EXTINF:-1 tvg-id="National Geographic HD" tvg-name="NAT GEOGRAPHIC SD" tvg-logo="https://lo1.in/fr/Nat geo HD.png" group-title="OTRAS RESOLUCIONES",NAT GEOGRAPHIC SD
+https://sxcce.dpdns.org/live/155024.m3u8
+#EXTINF:-1 tvg-id="M+ Acción HD" tvg-name="M+ ACCION HD" tvg-logo="https://lo1.in/sp/M+ ACCION.png" group-title="OTRAS RESOLUCIONES",M+ ACCION HD
+https://sxcce.dpdns.org/live/30946.m3u8
+#EXTINF:-1 tvg-id="M+ Cine Español" tvg-name="M+ CINE ESPAÃNOL HD" tvg-logo="https://lo1.in/sp/mcinesp.png" group-title="OTRAS RESOLUCIONES",M+ CINE ESPAÃNOL HD
+https://sxcce.dpdns.org/live/30950.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ CINE HD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ CINE HD
+https://sxcce.dpdns.org/live/30945.m3u8
+#EXTINF:-1 tvg-id="M+ Clásicos HD" tvg-name="M+ CLÁSICOS HD" tvg-logo="https://lo1.in/sp/mvistcla.png" group-title="OTRAS RESOLUCIONES",M+ CLÁSICOS HD
+https://sxcce.dpdns.org/live/165021.m3u8
+#EXTINF:-1 tvg-id="M+ Comedia HD" tvg-name="M+ COMEDIA HD" tvg-logo="https://lo1.in/sp/mvistcom.png" group-title="OTRAS RESOLUCIONES",M+ COMEDIA HD
+https://sxcce.dpdns.org/live/30947.m3u8
+#EXTINF:-1 tvg-id="M+ Drama HD" tvg-name="M+ DRAMA HD" tvg-logo="https://lo1.in/sp/M+ DRAMA.png" group-title="OTRAS RESOLUCIONES",M+ DRAMA HD
+https://sxcce.dpdns.org/live/30948.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ ESTRENOS 2 HD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ ESTRENOS 2 HD
+https://sxcce.dpdns.org/live/30949.m3u8
+#EXTINF:-1 tvg-id="M+ Estrenos HD" tvg-name="M+ ESTRENOS HD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ ESTRENOS HD
+https://sxcce.dpdns.org/live/1290042.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ FEST HD" tvg-logo="https://lo1.in/sp/M+ MUSICA.png" group-title="OTRAS RESOLUCIONES",M+ FEST HD
+https://sxcce.dpdns.org/live/92383.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES 2 HD" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES 2 HD
+https://sxcce.dpdns.org/live/30957.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES HD" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES HD
+https://sxcce.dpdns.org/live/30951.m3u8
+#EXTINF:-1 tvg-id="M+ Acción HD" tvg-name="M+ ACCION FHD" tvg-logo="https://lo1.in/sp/M+ ACCION.png" group-title="OTRAS RESOLUCIONES",M+ ACCION FHD
+https://sxcce.dpdns.org/live/30879.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ CINE FHD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ CINE FHD
+https://sxcce.dpdns.org/live/30878.m3u8
+#EXTINF:-1 tvg-id="M+ Clásicos HD" tvg-name="M+ CLáSICOS FHD" tvg-logo="https://lo1.in/sp/mvistcla.png" group-title="OTRAS RESOLUCIONES",M+ CLáSICOS FHD
+https://sxcce.dpdns.org/live/165023.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ CLINT EASTWOOD FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ CLINT EASTWOOD FHD
+https://sxcce.dpdns.org/live/1290039.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ ELLAS FHD" tvg-logo="https://lo1.in/sp/M+ ELLAS FHD.png" group-title="OTRAS RESOLUCIONES",M+ ELLAS FHD
+https://sxcce.dpdns.org/live/3228.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ ESTRENOS 2 FHD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ ESTRENOS 2 FHD
+https://sxcce.dpdns.org/live/30882.m3u8
+#EXTINF:-1 tvg-id="M+ Estrenos HD" tvg-name="M+ ESTRENOS FHD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ ESTRENOS FHD
+https://sxcce.dpdns.org/live/1290043.m3u8
+#EXTINF:-1 tvg-id="M+ Indie HD" tvg-name="M+ INDIE FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ INDIE FHD
+https://sxcce.dpdns.org/live/1226164.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES 2 FHD" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES 2 FHD
+https://sxcce.dpdns.org/live/30890.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES FHD" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES FHD
+https://sxcce.dpdns.org/live/30884.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUNTIME" tvg-logo="https://i.imgur.com/2USCMvP.png" group-title="OTRAS RESOLUCIONES",RUNTIME
+https://sxcce.dpdns.org/live/1290037.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUNTIME ACCION" tvg-logo="https://img2.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/360x180/runtime_accion.jpg" group-title="OTRAS RESOLUCIONES",RUNTIME ACCION
+https://sxcce.dpdns.org/live/1290036.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUNTIME COMEDIA" tvg-logo="https://img2.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/360x180/runtime_comedia_16x9.jpg" group-title="OTRAS RESOLUCIONES",RUNTIME COMEDIA
+https://sxcce.dpdns.org/live/1290035.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUNTIME FAMILIA" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",RUNTIME FAMILIA
+https://sxcce.dpdns.org/live/1290034.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUNTIME ROMANCE" tvg-logo="https://img1.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/360x180/runtime_romance_16x9.jpg" group-title="OTRAS RESOLUCIONES",RUNTIME ROMANCE
+https://sxcce.dpdns.org/live/1290033.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RUNTIME THRILLER + TERROR" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",RUNTIME THRILLER + TERROR
+https://sxcce.dpdns.org/live/1290032.m3u8
+#EXTINF:-1 tvg-id="M+ Clásicos HD" tvg-name="M+ CLÁSICOS HEVC" tvg-logo="https://lo1.in/sp/mvistcla.png" group-title="OTRAS RESOLUCIONES",M+ CLÁSICOS HEVC
+https://sxcce.dpdns.org/live/165022.m3u8
+#EXTINF:-1 tvg-id="M+ Comedia HD" tvg-name="M+ COMEDIA HEVC" tvg-logo="https://lo1.in/sp/mvistcom.png" group-title="OTRAS RESOLUCIONES",M+ COMEDIA HEVC
+https://sxcce.dpdns.org/live/33721.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES 2 HEVC" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES 2 HEVC
+https://sxcce.dpdns.org/live/33727.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES HEVC" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES HEVC
+https://sxcce.dpdns.org/live/33722.m3u8
+#EXTINF:-1 tvg-id="M+ Acción HD" tvg-name="M+ ACCION SD" tvg-logo="https://lo1.in/sp/M+ ACCION.png" group-title="OTRAS RESOLUCIONES",M+ ACCION SD
+https://sxcce.dpdns.org/live/155040.m3u8
+#EXTINF:-1 tvg-id="M+ Cine Español" tvg-name="M+ Cine Español SD" tvg-logo="https://lo1.in/sp/mcinesp.png" group-title="OTRAS RESOLUCIONES",M+ Cine Español SD
+https://sxcce.dpdns.org/live/156291.m3u8
+#EXTINF:-1 tvg-id="M+ Clásicos HD" tvg-name="M+ CLÁSICOS SD" tvg-logo="https://lo1.in/sp/mvistcla.png" group-title="OTRAS RESOLUCIONES",M+ CLÁSICOS SD
+https://sxcce.dpdns.org/live/648.m3u8
+#EXTINF:-1 tvg-id="M+ Comedia HD" tvg-name="M+ COMEDIA SD" tvg-logo="https://lo1.in/sp/mvistcom.png" group-title="OTRAS RESOLUCIONES",M+ COMEDIA SD
+https://sxcce.dpdns.org/live/155039.m3u8
+#EXTINF:-1 tvg-id="M+ Drama HD" tvg-name="M+ DRAMA SD" tvg-logo="https://lo1.in/sp/M+ DRAMA.png" group-title="OTRAS RESOLUCIONES",M+ DRAMA SD
+https://sxcce.dpdns.org/live/155038.m3u8
+#EXTINF:-1 tvg-id="M+ Estrenos HD" tvg-name="M+ ESTRENOS SD" tvg-logo="https://lo1.in/sp/mestr.png" group-title="OTRAS RESOLUCIONES",M+ ESTRENOS SD
+https://sxcce.dpdns.org/live/155060.m3u8
+#EXTINF:-1 tvg-id="M+ Indie HD" tvg-name="M+ INDIE SD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ INDIE SD
+https://sxcce.dpdns.org/live/948412.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES 2 SD" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES 2 SD
+https://sxcce.dpdns.org/live/646.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ SERIES SD" tvg-logo="https://lo1.in/sp/mserhd.png" group-title="OTRAS RESOLUCIONES",M+ SERIES SD
+https://sxcce.dpdns.org/live/155050.m3u8
+#EXTINF:-1 tvg-id="Onetoro" tvg-name="MUNDOTORO TV HD" tvg-logo="https://lo1.in/sp/MUNDOTORO TV.png" group-title="OTRAS RESOLUCIONES",MUNDOTORO TV HD
+https://sxcce.dpdns.org/live/5428.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-name="M+ LALIGA 2 SD" tvg-logo="https://lo1.in/sp/mvstlg2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA 2 SD
+https://sxcce.dpdns.org/live/155032.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA HEVC" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA HEVC
+https://sxcce.dpdns.org/live/33736.m3u8
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA SD" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA SD
+https://sxcce.dpdns.org/live/155033.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV BAR" tvg-name="M+ LALIGATV BAR FHD" tvg-logo="https://lo1.in/sp/M+ LALIGATV BAR.png" group-title="OTRAS RESOLUCIONES",M+ LALIGATV BAR FHD
+https://sxcce.dpdns.org/live/182998.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV BAR" tvg-name="M+ LALIGATV BAR HD" tvg-logo="https://lo1.in/sp/M+ LALIGATV BAR.png" group-title="OTRAS RESOLUCIONES",M+ LALIGATV BAR HD
+https://sxcce.dpdns.org/live/156410.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV BAR" tvg-name="M+ LALIGATV BAR HEVC" tvg-logo="https://lo1.in/sp/M+ LALIGA 3.png" group-title="OTRAS RESOLUCIONES",M+ LALIGATV BAR HEVC
+https://sxcce.dpdns.org/live/33679.m3u8
+#EXTINF:-1 tvg-id="Primera Federación" tvg-name="M+ PRIMERA FEDERACION FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ PRIMERA FEDERACION FHD
+https://sxcce.dpdns.org/live/1222951.m3u8
+#EXTINF:-1 tvg-id="Primera Federación" tvg-name="M+ PRIMERA FEDERACION HD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ PRIMERA FEDERACION HD
+https://sxcce.dpdns.org/live/1222950.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-name="M+ LALIGA TV HYPERMOTION FHD" tvg-logo="https://lo1.in/sp/M+ LALIGA TV.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION FHD
+https://sxcce.dpdns.org/live/6560.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-name="M+ LALIGA TV HYPERMOTION HD" tvg-logo="https://lo1.in/sp/M+ LALIGA TV.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION HD
+https://sxcce.dpdns.org/live/6561.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-name="M+ LALIGA TV HYPERMOTION M2 FHD" tvg-logo="https://lo1.in/sp/M+ LALIGA TV.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION M2 FHD
+https://sxcce.dpdns.org/live/24266.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-name="M+ LALIGA TV HYPERMOTION M2 HD" tvg-logo="https://lo1.in/sp/ligasmbam2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION M2 HD
+https://sxcce.dpdns.org/live/24267.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-name="M+ LALIGA TV HYPERMOTION M2 SD" tvg-logo="https://lo1.in/sp/ligasmbam2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION M2 SD
+https://sxcce.dpdns.org/live/12658.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 3" tvg-name="M+ LALIGA TV HYPERMOTION M3 FHD" tvg-logo="https://lo1.in/sp/ligasmbam2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION M3 FHD
+https://sxcce.dpdns.org/live/5234.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 3" tvg-name="M+ LALIGA TV HYPERMOTION M3 HD" tvg-logo="https://lo1.in/sp/ligasmbam2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION M3 HD
+https://sxcce.dpdns.org/live/926.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 3" tvg-name="M+ LALIGA TV HYPERMOTION M3 SD" tvg-logo="https://lo1.in/sp/ligasmbam2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION M3 SD
+https://sxcce.dpdns.org/live/12657.m3u8
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-name="M+ LALIGA TV HYPERMOTION SD" tvg-logo="https://lo1.in/sp/ligasmbam2.png" group-title="OTRAS RESOLUCIONES",M+ LALIGA TV HYPERMOTION SD
+https://sxcce.dpdns.org/live/12659.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ COPA AMERICA 1 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ COPA AMERICA 1 FHD
+https://sxcce.dpdns.org/live/789091.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ COPA AMERICA 2 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ COPA AMERICA 2 FHD
+https://sxcce.dpdns.org/live/789090.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ COPA DEL REY FHD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ COPA DEL REY FHD
+https://sxcce.dpdns.org/live/1036611.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ COPA DEL REY HD" tvg-logo="https://lo1.in/sp/sp.png" group-title="OTRAS RESOLUCIONES",M+ COPA DEL REY HD
+https://sxcce.dpdns.org/live/1036610.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LCAMPEONS 4K" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LCAMPEONS 4K
+https://sxcce.dpdns.org/live/167196.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LIGA DE CAMPEONES  14 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES  14 FHD
+https://sxcce.dpdns.org/live/1329264.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LIGA DE CAMPEONES  15 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES  15 FHD
+https://sxcce.dpdns.org/live/1329263.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LIGA DE CAMPEONES  16 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES  16 FHD
+https://sxcce.dpdns.org/live/1329262.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LIGA DE CAMPEONES  17 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES  17 FHD
+https://sxcce.dpdns.org/live/1329261.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LIGA DE CAMPEONES  18 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES  18 FHD
+https://sxcce.dpdns.org/live/1329260.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ LIGA DE CAMPEONES  19 FHD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES  19 FHD
+https://sxcce.dpdns.org/live/1329259.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="M+ LIGA DE CAMPEONES 01 FHD [BK]" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 01 FHD [BK]
+https://sxcce.dpdns.org/live/751408.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="M+ LIGA DE CAMPEONES 01 HD [BK]" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 01 HD [BK]
+https://sxcce.dpdns.org/live/751409.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="M+ LIGA DE CAMPEONES 01 HEVC" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 01 HEVC
+https://sxcce.dpdns.org/live/33735.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="M+ LIGA DE CAMPEONES 01 SD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 01 SD
+https://sxcce.dpdns.org/live/155061.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-name="M+ LIGA DE CAMPEONES 02 HEVC" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 02 HEVC
+https://sxcce.dpdns.org/live/96465.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-name="M+ LIGA DE CAMPEONES 02 SD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 02 SD
+https://sxcce.dpdns.org/live/164378.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-name="M+ LIGA DE CAMPEONES 03 HEVC" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 03 HEVC
+https://sxcce.dpdns.org/live/12656.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-name="M+ LIGA DE CAMPEONES 03 SD" tvg-logo="https://lo1.in/sp/sender.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 03 SD
+https://sxcce.dpdns.org/live/164377.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-name="M+ LIGA DE CAMPEONES 04 HEVC" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 04 HEVC
+https://sxcce.dpdns.org/live/12655.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-name="M+ LIGA DE CAMPEONES 04 SD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 04 SD
+https://sxcce.dpdns.org/live/155059.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-name="M+ LIGA DE CAMPEONES 05 SD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 05 SD
+https://sxcce.dpdns.org/live/155058.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 7" tvg-name="M+ LIGA DE CAMPEONES 07 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 07 HD
+https://sxcce.dpdns.org/live/140625.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 8" tvg-name="M+ LIGA DE CAMPEONES 08 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 08 HD
+https://sxcce.dpdns.org/live/140626.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 9" tvg-name="M+ LIGA DE CAMPEONES 09 HD" tvg-logo="https://lo1.in/sp/M+ LALIGATV BAR.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 09 HD
+https://sxcce.dpdns.org/live/156413.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 10" tvg-name="M+ LIGA DE CAMPEONES 10 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 10 HD
+https://sxcce.dpdns.org/live/5176.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 11" tvg-name="M+ LIGA DE CAMPEONES 11 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 11 HD
+https://sxcce.dpdns.org/live/5175.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 12" tvg-name="M+ LIGA DE CAMPEONES 12 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 12 HD
+https://sxcce.dpdns.org/live/5174.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 13" tvg-name="M+ LIGA DE CAMPEONES 13 HD" tvg-logo="https://lo1.in/sp/mvstcamp.png" group-title="OTRAS RESOLUCIONES",M+ LIGA DE CAMPEONES 13 HD
+https://sxcce.dpdns.org/live/5173.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-name="M+ BALONCESTO 1 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ BALONCESTO 1 FHD
+https://sxcce.dpdns.org/live/1503866.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-name="M+ BALONCESTO 2 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ BALONCESTO 2 FHD
+https://sxcce.dpdns.org/live/1503867.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto 3" tvg-name="M+ BALONCESTO 3 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ BALONCESTO 3 FHD
+https://sxcce.dpdns.org/live/1503868.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto 4" tvg-name="M+ BALONCESTO 4 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ BALONCESTO 4 FHD
+https://sxcce.dpdns.org/live/1503869.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto 5" tvg-name="M+ BALONCESTO 5 FHD" tvg-logo="https://lo1.in/sp/m+.png" group-title="OTRAS RESOLUCIONES",M+ BALONCESTO 5 FHD
+https://sxcce.dpdns.org/live/1503870.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ ELLAS HD" tvg-logo="https://lo1.in/sp/M+ ELLAS FHD.png" group-title="OTRAS RESOLUCIONES",M+ ELLAS HD
+https://sxcce.dpdns.org/live/2097.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ ELLAS HEVC" tvg-logo="https://lo1.in/sp/M+ ELLAS FHD.png" group-title="OTRAS RESOLUCIONES",M+ ELLAS HEVC
+https://sxcce.dpdns.org/live/5177.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="M+ ELLAS SD" tvg-logo="https://lo1.in/sp/M+ ELLAS FHD.png" group-title="OTRAS RESOLUCIONES",M+ ELLAS SD
+https://sxcce.dpdns.org/live/2096.m3u8
+#EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-name="M+ GOLF 2 FHD" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF 2 FHD
+https://sxcce.dpdns.org/live/19141.m3u8
+#EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-name="M+ GOLF 2 HD" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF 2 HD
+https://sxcce.dpdns.org/live/19142.m3u8
+#EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-name="M+ GOLF 2 SD" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF 2 SD
+https://sxcce.dpdns.org/live/19143.m3u8
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-name="M+ GOLF FHD" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF FHD
+https://sxcce.dpdns.org/live/30906.m3u8
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-name="M+ GOLF HD" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF HD
+https://sxcce.dpdns.org/live/30975.m3u8
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-name="M+ GOLF HEVC" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF HEVC
+https://sxcce.dpdns.org/live/33737.m3u8
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-name="M+ GOLF SD" tvg-logo="https://lo1.in/sp/mvstgolf.png" group-title="OTRAS RESOLUCIONES",M+ GOLF SD
+https://sxcce.dpdns.org/live/155028.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-name="M+ DEPORTES 1 HEVC" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 1 HEVC
+https://sxcce.dpdns.org/live/33739.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-name="M+ DEPORTES 1 SD" tvg-logo="https://lo1.in/sp/M+ DEPORTES 1.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 1 SD
+https://sxcce.dpdns.org/live/155031.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-name="M+ DEPORTES 2 HEVC" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 2 HEVC
+https://sxcce.dpdns.org/live/33740.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-name="M+ DEPORTES 2 SD" tvg-logo="https://lo1.in/sp/deprts2.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 2 SD
+https://sxcce.dpdns.org/live/155030.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-name="M+ DEPORTES 3 HEVC" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 3 HEVC
+https://sxcce.dpdns.org/live/5178.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-name="M+ DEPORTES 3 SD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 3 SD
+https://sxcce.dpdns.org/live/155029.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-name="M+ DEPORTES 4 SD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 4 SD
+https://sxcce.dpdns.org/live/644.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-name="M+ DEPORTES 5 SD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 5 SD
+https://sxcce.dpdns.org/live/643.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 6" tvg-name="M+ DEPORTES 6 SD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 6 SD
+https://sxcce.dpdns.org/live/642.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-name="M+ DEPORTES 7 FHD" tvg-logo="https://lo1.in/sp/mdepor1hd.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 7 FHD
+https://sxcce.dpdns.org/live/210786.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-name="M+ DEPORTES 7 HD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 7 HD
+https://sxcce.dpdns.org/live/3226.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-name="M+ DEPORTES 7 SD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 7 SD
+https://sxcce.dpdns.org/live/3227.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 8" tvg-name="M+ DEPORTES 8 SD" tvg-logo="https://lo1.in/sp/mp.png" group-title="OTRAS RESOLUCIONES",M+ DEPORTES 8 SD
+https://sxcce.dpdns.org/live/1290051.m3u8
+#EXTINF:-1 tvg-id="Mezzo Live HD" tvg-name="MEZZO LIVE HD" tvg-logo="https://i.imgur.com/H9ytKPN.png" group-title="OTRAS RESOLUCIONES",MEZZO LIVE HD
+https://sxcce.dpdns.org/live/31001.m3u8
+#EXTINF:-1 tvg-id="MTV España" tvg-name="MTV ESPANA HD" tvg-logo="https://lo1.in/sp/mtvesp.png" group-title="OTRAS RESOLUCIONES",MTV ESPANA HD
+https://sxcce.dpdns.org/live/30999.m3u8
+#EXTINF:-1 tvg-id="Mezzo" tvg-name="MEZZO FHD" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="OTRAS RESOLUCIONES",MEZZO FHD
+https://sxcce.dpdns.org/live/97630.m3u8
+#EXTINF:-1 tvg-id="Mezzo Live HD" tvg-name="MEZZO LIVE FHD" tvg-logo="https://i.imgur.com/H9ytKPN.png" group-title="OTRAS RESOLUCIONES",MEZZO LIVE FHD
+https://sxcce.dpdns.org/live/30930.m3u8
+#EXTINF:-1 tvg-id="MTV España" tvg-name="MTV ESPANA FHD" tvg-logo="https://lo1.in/sp/mtvesp.png" group-title="OTRAS RESOLUCIONES",MTV ESPANA FHD
+https://sxcce.dpdns.org/live/30929.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TRECE FHD" tvg-logo="https://sxcce.dpdns.org/logo/bcb3b32ddce55841.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc4%2FTrece.svg%2F960px-Trece.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2FTRECE.png" group-title="OTRAS RESOLUCIONES",TRECE FHD
+https://sxcce.dpdns.org/live/1091.m3u8
+#EXTINF:-1 tvg-id="Mezzo Live HD" tvg-name="MEZZO LIVE SD" tvg-logo="https://i.imgur.com/H9ytKPN.png" group-title="OTRAS RESOLUCIONES",MEZZO LIVE SD
+https://sxcce.dpdns.org/live/2091.m3u8
+#EXTINF:-1 tvg-id="Mezzo" tvg-name="MEZZO SD" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="OTRAS RESOLUCIONES",MEZZO SD
+https://sxcce.dpdns.org/live/2092.m3u8
+#EXTINF:-1 tvg-id="MTV España" tvg-name="MTV ESPANA SD" tvg-logo="https://lo1.in/sp/mtv.png" group-title="OTRAS RESOLUCIONES",MTV ESPANA SD
+https://sxcce.dpdns.org/live/610.m3u8
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-name="DAZN F1 ESPAÑA FHD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN F1 ESPAÑA FHD
+https://sxcce.dpdns.org/live/30907.m3u8
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-name="DAZN F1 ESPAÑA SD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN F1 ESPAÑA SD
+https://sxcce.dpdns.org/live/155018.m3u8
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-name="DAZN MOTOGP SD" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN MOTOGP SD
+https://sxcce.dpdns.org/live/1349238.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="DAZN LALIGA 1 HEVC" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN LALIGA 1 HEVC
+https://sxcce.dpdns.org/live/5181.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="DAZN LALIGA 1 SD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN LALIGA 1 SD
+https://sxcce.dpdns.org/live/3308.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-name="DAZN LALIGA 2 HEVC" tvg-logo="https://i.imgur.com/mfZExZx.png" group-title="OTRAS RESOLUCIONES",DAZN LALIGA 2 HEVC
+https://sxcce.dpdns.org/live/5180.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-name="DAZN LALIGA 2 SD" tvg-logo="https://i.imgur.com/mfZExZx.png" group-title="OTRAS RESOLUCIONES",DAZN LALIGA 2 SD
+https://sxcce.dpdns.org/live/3309.m3u8
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="DAZN 1 ESPAÑA HEVC" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN 1 ESPAÑA HEVC
+https://sxcce.dpdns.org/live/91783.m3u8
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="DAZN 1 ESPAÑA SD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN 1 ESPAÑA SD
+https://sxcce.dpdns.org/live/155035.m3u8
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-name="DAZN 2 ESPAÑA HEVC" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="OTRAS RESOLUCIONES",DAZN 2 ESPAÑA HEVC
+https://sxcce.dpdns.org/live/91784.m3u8
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-name="DAZN 2 ESPAÑA SD" tvg-logo="https://lo1.in/sp/DAZN 2 ESPAÑA.png" group-title="OTRAS RESOLUCIONES",DAZN 2 ESPAÑA SD
+https://sxcce.dpdns.org/live/155021.m3u8
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-name="DAZN 3 ESPAÑA HEVC" tvg-logo="https://lo1.in/sp/DAZN 3 ESPAÑA.png" group-title="OTRAS RESOLUCIONES",DAZN 3 ESPAÑA HEVC
+https://sxcce.dpdns.org/live/97619.m3u8
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-name="DAZN 3 ESPAÑA SD" tvg-logo="https://lo1.in/sp/DAZN 3 ESPAÑA.png" group-title="OTRAS RESOLUCIONES",DAZN 3 ESPAÑA SD
+https://sxcce.dpdns.org/live/155020.m3u8
+#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-name="DAZN 4 ESPAÑA HEVC" tvg-logo="https://lo1.in/sp/DAZN 4 ESPAÑA.png" group-title="OTRAS RESOLUCIONES",DAZN 4 ESPAÑA HEVC
+https://sxcce.dpdns.org/live/97620.m3u8
+#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-name="DAZN 4 ESPAÑA SD" tvg-logo="https://lo1.in/sp/DAZN 4 ESPAÑA.png" group-title="OTRAS RESOLUCIONES",DAZN 4 ESPAÑA SD
+https://sxcce.dpdns.org/live/155019.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 01 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 01 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255294.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 02 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 02 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255293.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 03 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 03 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255292.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 04 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 04 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255291.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 05 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 05 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255290.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 06 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 06 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255289.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 07 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 07 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255288.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 08 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 08 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255287.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 09 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 09 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255286.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 10 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 10 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255285.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 11 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 11 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255284.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 12 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 12 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255283.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 13 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 13 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255282.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 14 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 14 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255281.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 15 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 15 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255280.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 16 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 16 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255279.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 17 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 17 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255278.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 18 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 18 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255277.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 19 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 19 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255276.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 20 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 20 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255275.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 21 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 21 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255274.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 22 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 22 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255273.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 23 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 23 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255272.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 24 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 24 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255271.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 25 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 25 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255270.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 26 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 26 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255269.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 27 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 27 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1255268.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 28 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 28 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480047.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 29 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 29 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480048.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 30 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 30 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480049.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 31 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 31 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480050.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 32 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 32 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480051.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 33 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 33 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480052.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 34 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 34 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480053.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 35 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 35 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480054.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 36 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 36 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480055.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 37 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 37 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480056.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 38 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 38 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480057.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 39 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 39 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480058.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 40 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 40 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480059.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 41 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 41 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480060.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 42 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 42 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480061.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 43 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 43 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480062.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 44 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 44 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480063.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 45 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 45 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480064.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 46 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 46 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480065.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 47 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 47 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480066.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 48 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 48 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480067.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 49 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 49 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480068.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 50 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 50 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480069.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 51 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 51 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480070.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 52 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 52 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480071.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 53 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 53 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480072.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 54 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 54 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480073.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 55 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 55 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480074.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 56 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 56 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480075.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 57 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 57 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480076.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 58 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 58 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480077.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 59 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 59 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480078.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 60 [EVENT ONLY]" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN 60 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1480079.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-name="DAZN Baloncesto 1 FHD" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN Baloncesto 1 FHD
+https://sxcce.dpdns.org/live/1327634.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-name="DAZN Baloncesto 2 FHD" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN Baloncesto 2 FHD
+https://sxcce.dpdns.org/live/1327633.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-name="DAZN Baloncesto 3 FHD" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN Baloncesto 3 FHD
+https://sxcce.dpdns.org/live/1327632.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-name="DAZN ACB 1" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 1
+https://sxcce.dpdns.org/live/1269218.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-name="DAZN ACB 2" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 2
+https://sxcce.dpdns.org/live/1269217.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-name="DAZN ACB 3" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 3
+https://sxcce.dpdns.org/live/1269216.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN ACB 4" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 4
+https://sxcce.dpdns.org/live/1269215.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN ACB 5" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 5
+https://sxcce.dpdns.org/live/1269214.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN ACB 6" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 6
+https://sxcce.dpdns.org/live/1269213.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN ACB 7" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 7
+https://sxcce.dpdns.org/live/1288319.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN ACB 8" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 8
+https://sxcce.dpdns.org/live/1288318.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN ACB 9" tvg-logo="https://lo1.in/ca/dzncaleo.png" group-title="OTRAS RESOLUCIONES",DAZN ACB 9
+https://sxcce.dpdns.org/live/1288317.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 01 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 01 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219972.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 02 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 02 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219971.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 03 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 03 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219970.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 04 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 04 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219969.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 05 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 05 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219968.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 06 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 06 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219967.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 07 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 07 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219966.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 08 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 08 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219965.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 09 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 09 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219964.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 10 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 10 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219963.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 11 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 11 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219962.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 12 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 12 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219961.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 13 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 13 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219960.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 14 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 14 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219959.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 15 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 15 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219958.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 16 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 16 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219957.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 17 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 17 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219956.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 18 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 18 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219955.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 19 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 19 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219954.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 20 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 20 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219953.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 21 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 21 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219952.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 22 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 22 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219951.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 23 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 23 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219950.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 24 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 24 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219949.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 25 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 25 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219948.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 26 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 26 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219947.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 27 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 27 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219946.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 28 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 28 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219945.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 29 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 29 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219944.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 30 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 30 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219943.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 31 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 31 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219942.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 32 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 32 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219941.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 33 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 33 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219940.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 34 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 34 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219939.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 35 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 35 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219938.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 36 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 36 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219937.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 37 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 37 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219936.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 38 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 38 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219935.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 39 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 39 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219934.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 40 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 40 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219933.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 41 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 41 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219932.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 42 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 42 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219931.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 43 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 43 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219930.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 44 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 44 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219929.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 45 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 45 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219928.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 46 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 46 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219927.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 47 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 47 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219926.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 48 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 48 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219925.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 49 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 49 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219924.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LALIGA+ 50 [EVENT ONLY]" tvg-logo="https://lo1.in/sp/lliga.png" group-title="OTRAS RESOLUCIONES",LALIGA+ 50 [EVENT ONLY]
+https://sxcce.dpdns.org/live/1219923.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-name="EUROSPORT 1 FHD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="OTRAS RESOLUCIONES",EUROSPORT 1 FHD
+https://sxcce.dpdns.org/live/30911.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-name="EUROSPORT 1 HD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="OTRAS RESOLUCIONES",EUROSPORT 1 HD
+https://sxcce.dpdns.org/live/30980.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-name="EUROSPORT 1 SD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="OTRAS RESOLUCIONES",EUROSPORT 1 SD
+https://sxcce.dpdns.org/live/155027.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="EUROSPORT 2 FHD" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="OTRAS RESOLUCIONES",EUROSPORT 2 FHD
+https://sxcce.dpdns.org/live/30912.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="EUROSPORT 2 HD" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="OTRAS RESOLUCIONES",EUROSPORT 2 HD
+https://sxcce.dpdns.org/live/30981.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="EUROSPORT 2 SD" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="OTRAS RESOLUCIONES",EUROSPORT 2 SD
+https://sxcce.dpdns.org/live/155026.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GOL FHD" tvg-logo="https://sxcce.dpdns.org/logo/558c1c5fee307caa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F73%2FGol.svg%2F960px-Gol.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fgol.png" group-title="OTRAS RESOLUCIONES",GOL FHD
+https://sxcce.dpdns.org/live/30909.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GOL HD" tvg-logo="https://sxcce.dpdns.org/logo/558c1c5fee307caa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F73%2FGol.svg%2F960px-Gol.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fgol.png" group-title="OTRAS RESOLUCIONES",GOL HD
+https://sxcce.dpdns.org/live/30977.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GOL SD" tvg-logo="https://sxcce.dpdns.org/logo/558c1c5fee307caa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F73%2FGol.svg%2F960px-Gol.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fgol.png" group-title="OTRAS RESOLUCIONES",GOL SD
+https://sxcce.dpdns.org/live/640.m3u8
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-name="REAL MADRID TV FHD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="OTRAS RESOLUCIONES",REAL MADRID TV FHD
+https://sxcce.dpdns.org/live/1290052.m3u8
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-name="REAL MADRID TV HD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="OTRAS RESOLUCIONES",REAL MADRID TV HD
+https://sxcce.dpdns.org/live/30979.m3u8
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-name="REAL MADRID TV SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="OTRAS RESOLUCIONES",REAL MADRID TV SD
+https://sxcce.dpdns.org/live/12654.m3u8
+#EXTINF:-1 tvg-id="Teledeporte" tvg-name="TELEDEPORTE FHD" tvg-logo="https://sxcce.dpdns.org/logo/4bd2f0d53f7b6d73.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd1%2FTDP_2026.svg%2F960px-TDP_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fteledepo.png" group-title="OTRAS RESOLUCIONES",TELEDEPORTE FHD
+https://sxcce.dpdns.org/live/30910.m3u8
+#EXTINF:-1 tvg-id="Teledeporte" tvg-name="TELEDEPORTE HD" tvg-logo="https://sxcce.dpdns.org/logo/4bd2f0d53f7b6d73.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd1%2FTDP_2026.svg%2F960px-TDP_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fteledepo.png" group-title="OTRAS RESOLUCIONES",TELEDEPORTE HD
+https://sxcce.dpdns.org/live/30978.m3u8
+#EXTINF:-1 tvg-id="Teledeporte" tvg-name="TELEDEPORTE SD" tvg-logo="https://sxcce.dpdns.org/logo/4bd2f0d53f7b6d73.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd1%2FTDP_2026.svg%2F960px-TDP_2026.svg.png&f=https%3A%2F%2Flo1.in%2Fsp%2Fteledepo.png" group-title="OTRAS RESOLUCIONES",TELEDEPORTE SD
+https://sxcce.dpdns.org/live/641.m3u8
+#EXTINF:-1 tvg-id="Baby TV" tvg-name="BABY TV HD" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="OTRAS RESOLUCIONES",BABY TV HD
+https://sxcce.dpdns.org/live/30995.m3u8
+#EXTINF:-1 tvg-id="Boing" tvg-name="BOING HD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="OTRAS RESOLUCIONES",BOING HD
+https://sxcce.dpdns.org/live/30993.m3u8
+#EXTINF:-1 tvg-id="Baby TV" tvg-name="BABY TV SD" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="OTRAS RESOLUCIONES",BABY TV SD
+https://sxcce.dpdns.org/live/612.m3u8
+#EXTINF:-1 tvg-id="Boing" tvg-name="BOING SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="OTRAS RESOLUCIONES",BOING SD
+https://sxcce.dpdns.org/live/611.m3u8
+#EXTINF:-1 tvg-id="Boing" tvg-name="BOING FHD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="OTRAS RESOLUCIONES",BOING FHD
+https://sxcce.dpdns.org/live/30923.m3u8
